@@ -1,8 +1,8 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 3,
-   "max_id": "2127487264725094540"
+   "failures": 0,
+   "max_id": "2127508385369370627"
   }
  },
  "items": {
@@ -271,6 +271,20 @@
    "first_seen": "2026-11-30T19:49:26.666233+00:00",
    "published": "2026-11-30T19:37:45+00:00",
    "title": "@ClaudeDevs: The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of to…"
+  },
+  "https://x.com/ClaudeDevs/status/2127508383783903626": {
+   "account": "ClaudeDevs",
+   "description": "We've just expanded the Claude Code Projects public beta to Team and Enterprise.\n\nTo get started, an Owner needs to turn it on for your organization. You can find it in Organization settings > Projects and turn on Project coordinator, or go to https://claude.ai/admin-settings/projects",
+   "first_seen": "2026-11-30T21:49:04.954989+00:00",
+   "published": "2026-11-30T21:01:40+00:00",
+   "title": "@ClaudeDevs: We've just expanded the Claude Code Projects public beta to Team and Enterprise."
+  },
+  "https://x.com/ClaudeDevs/status/2127508385369370627": {
+   "account": "ClaudeDevs",
+   "description": "A Project is one ongoing conversation where Claude coordinates the work for you, running each task as its own thread in parallel.\n\nRead more in our docs: https://code.claude.com/docs/en/claude-projects",
+   "first_seen": "2026-11-30T21:49:04.954989+00:00",
+   "published": "2026-11-30T21:01:40+00:00",
+   "title": "@ClaudeDevs: A Project is one ongoing conversation where Claude coordinates the work for you, running each task…"
   }
  }
 }

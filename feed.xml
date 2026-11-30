@@ -3,7 +3,25 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Mon, 30 Nov 2026 19:37:45 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 21:01:40 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: We've just expanded the Claude Code Projects public beta to Team and Enterprise.</title>
+<link>https://x.com/ClaudeDevs/status/2127508383783903626</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127508383783903626</guid>
+<pubDate>Mon, 30 Nov 2026 21:01:40 +0000</pubDate>
+<description>We've just expanded the Claude Code Projects public beta to Team and Enterprise.
+
+To get started, an Owner needs to turn it on for your organization. You can find it in Organization settings &gt; Projects and turn on Project coordinator, or go to https://claude.ai/admin-settings/projects</description>
+</item>
+<item>
+<title>@ClaudeDevs: A Project is one ongoing conversation where Claude coordinates the work for you, running each task…</title>
+<link>https://x.com/ClaudeDevs/status/2127508385369370627</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127508385369370627</guid>
+<pubDate>Mon, 30 Nov 2026 21:01:40 +0000</pubDate>
+<description>A Project is one ongoing conversation where Claude coordinates the work for you, running each task as its own thread in parallel.
+
+Read more in our docs: https://code.claude.com/docs/en/claude-projects</description>
+</item>
 <item>
 <title>@ClaudeDevs: The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of to…</title>
 <link>https://x.com/ClaudeDevs/status/2127487264725094540</link>
@@ -434,20 +452,6 @@ You can host the agent harness, sandboxes, and session history, in your own clou
 <title>Announcements</title>
 <link>https://www.anthropic.com/news/announcements</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/announcements</guid>
-<pubDate>Tue, 20 Oct 2026 17:26:10 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>Features</title>
-<link>https://www.anthropic.com/news/features</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/features</guid>
-<pubDate>Tue, 20 Oct 2026 17:26:10 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>Models</title>
-<link>https://www.anthropic.com/news/models</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/models</guid>
 <pubDate>Tue, 20 Oct 2026 17:26:10 +0000</pubDate>
 <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
 </item>
