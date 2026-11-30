@@ -1,8 +1,8 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 2,
-   "max_id": "2125628717263372512"
+   "failures": 0,
+   "max_id": "2127487264725094540"
   }
  },
  "items": {
@@ -250,6 +250,27 @@
    "first_seen": "2026-11-25T18:22:06.489294+00:00",
    "published": "2026-11-25T16:32:33+00:00",
    "title": "@ClaudeDevs: Our new engineering blog shares how we migrated the Claude Messages API from Python to Rust. "
+  },
+  "https://x.com/ClaudeDevs/status/2127487260300079139": {
+   "account": "ClaudeDevs",
+   "description": "You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull requests for vulnerabilities, suggests fixes you can commit, and can block the merge.\n\nYou can also triage scanner findings, reduce your attack surface, and watch scans live.",
+   "first_seen": "2026-11-30T19:49:26.666233+00:00",
+   "published": "2026-11-30T19:37:44+00:00",
+   "title": "@ClaudeDevs: You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull…"
+  },
+  "https://x.com/ClaudeDevs/status/2127487262648860887": {
+   "account": "ClaudeDevs",
+   "description": "Vulnerability Triage takes a SARIF file from your scanner and returns the valid findings in fix order.\n\nAttack surface analysis finds exposed code you may not need and can propose patches for you to test, and the live view shows each scan as it runs in your terminal.",
+   "first_seen": "2026-11-30T19:49:26.666233+00:00",
+   "published": "2026-11-30T19:37:44+00:00",
+   "title": "@ClaudeDevs: Vulnerability Triage takes a SARIF file from your scanner and returns the valid findings in fix ord…"
+  },
+  "https://x.com/ClaudeDevs/status/2127487264725094540": {
+   "account": "ClaudeDevs",
+   "description": "The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of tokens, and the GitHub Action doesn't support subscription sign-in.\n\n/plugin install claude-security@claude-plugins-official\n\nDocs: https://code.claude.com/docs/en/claude-security",
+   "first_seen": "2026-11-30T19:49:26.666233+00:00",
+   "published": "2026-11-30T19:37:45+00:00",
+   "title": "@ClaudeDevs: The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of to…"
   }
  }
 }

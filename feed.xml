@@ -3,7 +3,36 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Wed, 25 Nov 2026 16:32:33 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 19:37:45 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of to…</title>
+<link>https://x.com/ClaudeDevs/status/2127487264725094540</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127487264725094540</guid>
+<pubDate>Mon, 30 Nov 2026 19:37:45 +0000</pubDate>
+<description>The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of tokens, and the GitHub Action doesn't support subscription sign-in.
+
+/plugin install claude-security@claude-plugins-official
+
+Docs: https://code.claude.com/docs/en/claude-security</description>
+</item>
+<item>
+<title>@ClaudeDevs: You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull…</title>
+<link>https://x.com/ClaudeDevs/status/2127487260300079139</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127487260300079139</guid>
+<pubDate>Mon, 30 Nov 2026 19:37:44 +0000</pubDate>
+<description>You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull requests for vulnerabilities, suggests fixes you can commit, and can block the merge.
+
+You can also triage scanner findings, reduce your attack surface, and watch scans live.</description>
+</item>
+<item>
+<title>@ClaudeDevs: Vulnerability Triage takes a SARIF file from your scanner and returns the valid findings in fix ord…</title>
+<link>https://x.com/ClaudeDevs/status/2127487262648860887</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127487262648860887</guid>
+<pubDate>Mon, 30 Nov 2026 19:37:44 +0000</pubDate>
+<description>Vulnerability Triage takes a SARIF file from your scanner and returns the valid findings in fix order.
+
+Attack surface analysis finds exposed code you may not need and can propose patches for you to test, and the live view shows each scan as it runs in your terminal.</description>
+</item>
 <item>
 <title>@ClaudeDevs: Our new engineering blog shares how we migrated the Claude Messages API from Python to Rust. </title>
 <link>https://x.com/ClaudeDevs/status/2125628717263372512</link>
@@ -419,27 +448,6 @@ You can host the agent harness, sandboxes, and session history, in your own clou
 <title>Models</title>
 <link>https://www.anthropic.com/news/models</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/models</guid>
-<pubDate>Tue, 20 Oct 2026 17:26:10 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>Partnerships</title>
-<link>https://www.anthropic.com/news/partnerships</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/partnerships</guid>
-<pubDate>Tue, 20 Oct 2026 17:26:10 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>Policy</title>
-<link>https://www.anthropic.com/news/policy</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/policy</guid>
-<pubDate>Tue, 20 Oct 2026 17:26:10 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>Product</title>
-<link>https://www.anthropic.com/news/product</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/product</guid>
 <pubDate>Tue, 20 Oct 2026 17:26:10 +0000</pubDate>
 <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
 </item>
