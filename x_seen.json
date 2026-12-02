@@ -2,7 +2,7 @@
  "accounts": {
   "ClaudeDevs": {
    "failures": 0,
-   "max_id": "2127508385369370627"
+   "max_id": "2127839011448500694"
   }
  },
  "items": {
@@ -285,6 +285,27 @@
    "first_seen": "2026-11-30T21:49:04.954989+00:00",
    "published": "2026-11-30T21:01:40+00:00",
    "title": "@ClaudeDevs: A Project is one ongoing conversation where Claude coordinates the work for you, running each task…"
+  },
+  "https://x.com/ClaudeDevs/status/2127839008151736748": {
+   "account": "ClaudeDevs",
+   "description": "Claude as the trusted issuer for auto-connect is now generally available on Team and Enterprise plans.\n\nAdd support to your plugin so teams can automatically connect to it when they log in to Claude.\n\nStart building: https://claude.com/docs/connectors/building/enterprise-managed-auth",
+   "first_seen": "2026-12-02T14:38:34.057534+00:00",
+   "published": "2026-12-01T18:55:27+00:00",
+   "title": "@ClaudeDevs: Claude as the trusted issuer for auto-connect is now generally available on Team and Enterprise pla…"
+  },
+  "https://x.com/ClaudeDevs/status/2127839009951133946": {
+   "account": "ClaudeDevs",
+   "description": "We first made auto-connect available through supported identity providers (IdPs). Now it's also generally available with Claude as the trusted issuer, so teams can auto-connect to plugins even if their IdP isn’t supported.",
+   "first_seen": "2026-12-02T14:38:34.057534+00:00",
+   "published": "2026-12-01T18:55:27+00:00",
+   "title": "@ClaudeDevs: We first made auto-connect available through supported identity providers (IdPs). Now it's also gen…"
+  },
+  "https://x.com/ClaudeDevs/status/2127839011448500694": {
+   "account": "ClaudeDevs",
+   "description": "Auto-connect is our implementation of Enterprise-Managed Auth (EMA) in Claude. EMA is an official MCP extension.\n\nLearn more: https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization",
+   "first_seen": "2026-12-02T14:38:34.057534+00:00",
+   "published": "2026-12-01T18:55:28+00:00",
+   "title": "@ClaudeDevs: Auto-connect is our implementation of Enterprise-Managed Auth (EMA) in Claude. EMA is an official M…"
   }
  }
 }
