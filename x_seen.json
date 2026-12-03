@@ -2,7 +2,7 @@
  "accounts": {
   "ClaudeDevs": {
    "failures": 0,
-   "max_id": "2127839011448500694"
+   "max_id": "2128168045449548261"
   }
  },
  "items": {
@@ -306,6 +306,27 @@
    "first_seen": "2026-12-02T14:38:34.057534+00:00",
    "published": "2026-12-01T18:55:28+00:00",
    "title": "@ClaudeDevs: Auto-connect is our implementation of Enterprise-Managed Auth (EMA) in Claude. EMA is an official M…"
+  },
+  "https://x.com/ClaudeDevs/status/2128168040353407364": {
+   "account": "ClaudeDevs",
+   "description": "You can now build with Claude Managed Agents on Amazon Bedrock, in public preview.\n\nYour agents run with the IAM policies, audit logs, and infra you already use on AWS. Built-in tools like bash and file editing run in your own AWS account.",
+   "first_seen": "2026-12-03T16:54:13.689828+00:00",
+   "published": "2026-12-02T16:42:54+00:00",
+   "title": "@ClaudeDevs: You can now build with Claude Managed Agents on Amazon Bedrock, in public preview."
+  },
+  "https://x.com/ClaudeDevs/status/2128168042542862449": {
+   "account": "ClaudeDevs",
+   "description": "On Bedrock, AWS operates the service. If you run built-in tools on AgentCore Runtime, each session gets its own container. Agents reach MCP tools through AgentCore Gateway with IAM roles you define.",
+   "first_seen": "2026-12-03T16:54:13.689828+00:00",
+   "published": "2026-12-02T16:42:55+00:00",
+   "title": "@ClaudeDevs: On Bedrock, AWS operates the service. If you run built-in tools on AgentCore Runtime, each session…"
+  },
+  "https://x.com/ClaudeDevs/status/2128168045449548261": {
+   "account": "ClaudeDevs",
+   "description": "Claude Managed Agents is also available on Claude Platform on AWS, which Anthropic operates.\nDocs: https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock#claude-managed-agents",
+   "first_seen": "2026-12-03T16:54:13.689828+00:00",
+   "published": "2026-12-02T16:42:56+00:00",
+   "title": "@ClaudeDevs: Claude Managed Agents is also available on Claude Platform on AWS, which Anthropic operates."
   }
  }
 }

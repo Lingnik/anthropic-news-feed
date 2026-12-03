@@ -3,7 +3,38 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Tue, 01 Dec 2026 18:55:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 16:42:56 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: Claude Managed Agents is also available on Claude Platform on AWS, which Anthropic operates.</title>
+<link>https://x.com/ClaudeDevs/status/2128168045449548261</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128168045449548261</guid>
+<pubDate>Wed, 02 Dec 2026 16:42:56 +0000</pubDate>
+<description>Claude Managed Agents is also available on Claude Platform on AWS, which Anthropic operates.
+Docs: https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock#claude-managed-agents</description>
+</item>
+<item>
+<title>@ClaudeDevs: On Bedrock, AWS operates the service. If you run built-in tools on AgentCore Runtime, each session…</title>
+<link>https://x.com/ClaudeDevs/status/2128168042542862449</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128168042542862449</guid>
+<pubDate>Wed, 02 Dec 2026 16:42:55 +0000</pubDate>
+<description>On Bedrock, AWS operates the service. If you run built-in tools on AgentCore Runtime, each session gets its own container. Agents reach MCP tools through AgentCore Gateway with IAM roles you define.</description>
+</item>
+<item>
+<title>@ClaudeDevs: You can now build with Claude Managed Agents on Amazon Bedrock, in public preview.</title>
+<link>https://x.com/ClaudeDevs/status/2128168040353407364</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128168040353407364</guid>
+<pubDate>Wed, 02 Dec 2026 16:42:54 +0000</pubDate>
+<description>You can now build with Claude Managed Agents on Amazon Bedrock, in public preview.
+
+Your agents run with the IAM policies, audit logs, and infra you already use on AWS. Built-in tools like bash and file editing run in your own AWS account.</description>
+</item>
+<item>
+<title>Joint statement on transition to post-quantum cryptography</title>
+<link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
+</item>
 <item>
 <title>@ClaudeDevs: Auto-connect is our implementation of Enterprise-Managed Auth (EMA) in Claude. EMA is an official M…</title>
 <link>https://x.com/ClaudeDevs/status/2127839011448500694</link>
@@ -432,33 +463,5 @@ You can host the agent harness, sandboxes, and session history, in your own clou
 <guid isPermaLink="true">https://www.anthropic.com/news/roadshow-launch</guid>
 <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
 <description>Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.</description>
-</item>
-<item>
-<title>AI for Science expands to foundations and institutions</title>
-<link>https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions</guid>
-<pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-<description>We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.</description>
-</item>
-<item>
-<title>Expanding our partnership with GSA to bring Claude to all levels of government</title>
-<link>https://www.anthropic.com/news/expanding-partnership-gsa</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/expanding-partnership-gsa</guid>
-<pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>Anthropic files S-1 with the SEC for proposed initial public offering</title>
-<link>https://www.anthropic.com/news/s1-sec</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/s1-sec</guid>
-<pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>Donating Agent Skills to the Agentic AI Foundation</title>
-<link>https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation</guid>
-<pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
 </item>
 </channel></rss>
