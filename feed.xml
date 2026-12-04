@@ -3,7 +3,69 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Wed, 02 Dec 2026 16:42:56 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 23:37:55 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: Meet the winners of Built with Claude Japan 2026! Builders submitted 225 projects, from tools for s…</title>
+<link>https://x.com/ClaudeDevs/status/2128634866883604788</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128634866883604788</guid>
+<pubDate>Thu, 03 Dec 2026 23:37:55 +0000</pubDate>
+<description>Meet the winners of Built with Claude Japan 2026! Builders submitted 225 projects, from tools for small trucking companies to accessible gaming.
+
+ついに日本のハッカソンが終わりました！受賞者の皆さん、おめでとうございます！
+
+https://cerebralvalley.ai/e/built-with-claude-japan2026/hackathon/gallery #claudejapan2026</description>
+</item>
+<item>
+<title>@ClaudeDevs: 🥇 Backfull helps small trucking companies document long waits and empty trips. Claude can help draf…</title>
+<link>https://x.com/ClaudeDevs/status/2128634868456386958</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128634868456386958</guid>
+<pubDate>Thu, 03 Dec 2026 23:37:55 +0000</pubDate>
+<description>🥇 Backfull helps small trucking companies document long waits and empty trips. Claude can help draft the explanation for shippers. https://youtu.be/D59OlKkG7W8
+
+🥈 よみどころ maps permit rules across prefectures. Claude reads guides from all 47 and adds page citations. https://youtu.be/iyyidisgp8Y
+
+🥉 HIRAKU lets makers test a design in simulation before building it. Claude chooses the tests and revises the design. https://youtu.be/tAiQeuIec6g</description>
+</item>
+<item>
+<title>@ClaudeDevs: 🏅 TSUMUGI（紡ぎ） explains the history behind a place from a photo. Claude reads the sign and checks mu…</title>
+<link>https://x.com/ClaudeDevs/status/2128634870008328600</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128634870008328600</guid>
+<pubDate>Thu, 03 Dec 2026 23:37:55 +0000</pubDate>
+<description>🏅 TSUMUGI（紡ぎ） explains the history behind a place from a photo. Claude reads the sign and checks multiple sources. https://youtu.be/ftTCR_WoUME
+
+🏅 外付けの目 helps blind players enjoy visual novels on their own. Claude reads on-screen text and describes scenes. https://www.youtube.com/watch?v=CgywcWsxEbE
+
+🏅 継ぐ records jewelry artisans' know-how. Claude turns their advice into design rules for them to approve. https://youtu.be/vPZL_vgXlNs</description>
+</item>
+<item>
+<title>@ClaudeDevs: The provider also manages:</title>
+<link>https://x.com/ClaudeDevs/status/2128621165103186256</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128621165103186256</guid>
+<pubDate>Thu, 03 Dec 2026 22:43:28 +0000</pubDate>
+<description>The provider also manages:
+
+Claude Managed Agents
+- Environments and vaults
+- Skills and memory stores
+- Deployments
+
+Admin API
+- Service accounts and Workload Identity Federation
+- Customer-managed encryption keys
+
+Docs: https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform</description>
+</item>
+<item>
+<title>@ClaudeDevs: The Anthropic Terraform provider is now in public beta.</title>
+<link>https://x.com/ClaudeDevs/status/2128621163396088106</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128621163396088106</guid>
+<pubDate>Thu, 03 Dec 2026 22:43:27 +0000</pubDate>
+<description>The Anthropic Terraform provider is now in public beta.
+
+Define Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.
+
+Set `anthropics/anthropic` as a provider to try it.</description>
+</item>
 <item>
 <title>@ClaudeDevs: Claude Managed Agents is also available on Claude Platform on AWS, which Anthropic operates.</title>
 <link>https://x.com/ClaudeDevs/status/2128168045449548261</link>
@@ -419,49 +481,5 @@ Open the thread's menu and pick Share! Threads that had access to your computer 
 <description>We've made some big updates to Projects in Claude Code!
 
 In a project, Claude coordinates your tasks across parallel threads. The coordinator is now much more proactive. It answers your questions in the project chat and gives you updates on the status of your ongoing threads.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Watch the full conversation:</title>
-<link>https://x.com/ClaudeDevs/status/2120962482584101217</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2120962482584101217</guid>
-<pubDate>Thu, 12 Nov 2026 19:30:36 +0000</pubDate>
-<description>Watch the full conversation:
-https://youtu.be/p2xvJAbF-i4</description>
-</item>
-<item>
-<title>@ClaudeDevs: New video: @dejno and @luccasiau discuss how we launch new models on our API and the features that…</title>
-<link>https://x.com/ClaudeDevs/status/2120962481225146636</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2120962481225146636</guid>
-<pubDate>Thu, 12 Nov 2026 19:30:35 +0000</pubDate>
-<description>New video: @dejno and @luccasiau discuss how we launch new models on our API and the features that ship with them.
-
-They also dig into how to rethink your harness and measure cost per task when you upgrade to a new model.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Use self-hosted Managed Agents for work that needs access to your code and internal systems, like f…</title>
-<link>https://x.com/ClaudeDevs/status/2120938990518116578</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2120938990518116578</guid>
-<pubDate>Thu, 12 Nov 2026 17:57:15 +0000</pubDate>
-<description>Use self-hosted Managed Agents for work that needs access to your code and internal systems, like fixing broken builds or triaging alerts.
-
-This private beta is only available to eligible orgs, and you can request access with your Anthropic account team.
-
-https://claude.com/resources/articles/self-hosted-claude-managed-agents</description>
-</item>
-<item>
-<title>@ClaudeDevs: Self-hosted Claude Managed Agents is now in private beta.</title>
-<link>https://x.com/ClaudeDevs/status/2120938988165091693</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2120938988165091693</guid>
-<pubDate>Thu, 12 Nov 2026 17:57:14 +0000</pubDate>
-<description>Self-hosted Claude Managed Agents is now in private beta.
-
-You can host the agent harness, sandboxes, and session history, in your own cloud or on-premises, and choose where requests to Claude are sent.</description>
-</item>
-<item>
-<title>Anthropic launches roadshow for proposed initial public offering</title>
-<link>https://www.anthropic.com/news/roadshow-launch</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/roadshow-launch</guid>
-<pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-<description>Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.</description>
 </item>
 </channel></rss>

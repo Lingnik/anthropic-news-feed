@@ -2,7 +2,7 @@
  "accounts": {
   "ClaudeDevs": {
    "failures": 0,
-   "max_id": "2128168045449548261"
+   "max_id": "2128634870008328600"
   }
  },
  "items": {
@@ -327,6 +327,41 @@
    "first_seen": "2026-12-03T16:54:13.689828+00:00",
    "published": "2026-12-02T16:42:56+00:00",
    "title": "@ClaudeDevs: Claude Managed Agents is also available on Claude Platform on AWS, which Anthropic operates."
+  },
+  "https://x.com/ClaudeDevs/status/2128621163396088106": {
+   "account": "ClaudeDevs",
+   "description": "The Anthropic Terraform provider is now in public beta.\n\nDefine Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.\n\nSet `anthropics/anthropic` as a provider to try it.",
+   "first_seen": "2026-12-04T09:09:49.677260+00:00",
+   "published": "2026-12-03T22:43:27+00:00",
+   "title": "@ClaudeDevs: The Anthropic Terraform provider is now in public beta."
+  },
+  "https://x.com/ClaudeDevs/status/2128621165103186256": {
+   "account": "ClaudeDevs",
+   "description": "The provider also manages:\n\nClaude Managed Agents\n- Environments and vaults\n- Skills and memory stores\n- Deployments\n\nAdmin API\n- Service accounts and Workload Identity Federation\n- Customer-managed encryption keys\n\nDocs: https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+   "first_seen": "2026-12-04T09:09:49.677260+00:00",
+   "published": "2026-12-03T22:43:28+00:00",
+   "title": "@ClaudeDevs: The provider also manages:"
+  },
+  "https://x.com/ClaudeDevs/status/2128634866883604788": {
+   "account": "ClaudeDevs",
+   "description": "Meet the winners of Built with Claude Japan 2026! Builders submitted 225 projects, from tools for small trucking companies to accessible gaming.\n\nついに日本のハッカソンが終わりました！受賞者の皆さん、おめでとうございます！\n\nhttps://cerebralvalley.ai/e/built-with-claude-japan2026/hackathon/gallery #claudejapan2026",
+   "first_seen": "2026-12-04T09:09:49.677260+00:00",
+   "published": "2026-12-03T23:37:55+00:00",
+   "title": "@ClaudeDevs: Meet the winners of Built with Claude Japan 2026! Builders submitted 225 projects, from tools for s…"
+  },
+  "https://x.com/ClaudeDevs/status/2128634868456386958": {
+   "account": "ClaudeDevs",
+   "description": "🥇 Backfull helps small trucking companies document long waits and empty trips. Claude can help draft the explanation for shippers. https://youtu.be/D59OlKkG7W8\n\n🥈 よみどころ maps permit rules across prefectures. Claude reads guides from all 47 and adds page citations. https://youtu.be/iyyidisgp8Y\n\n🥉 HIRAKU lets makers test a design in simulation before building it. Claude chooses the tests and revises the design. https://youtu.be/tAiQeuIec6g",
+   "first_seen": "2026-12-04T09:09:49.677260+00:00",
+   "published": "2026-12-03T23:37:55+00:00",
+   "title": "@ClaudeDevs: 🥇 Backfull helps small trucking companies document long waits and empty trips. Claude can help draf…"
+  },
+  "https://x.com/ClaudeDevs/status/2128634870008328600": {
+   "account": "ClaudeDevs",
+   "description": "🏅 TSUMUGI（紡ぎ） explains the history behind a place from a photo. Claude reads the sign and checks multiple sources. https://youtu.be/ftTCR_WoUME\n\n🏅 外付けの目 helps blind players enjoy visual novels on their own. Claude reads on-screen text and describes scenes. https://www.youtube.com/watch?v=CgywcWsxEbE\n\n🏅 継ぐ records jewelry artisans' know-how. Claude turns their advice into design rules for them to approve. https://youtu.be/vPZL_vgXlNs",
+   "first_seen": "2026-12-04T09:09:49.677260+00:00",
+   "published": "2026-12-03T23:37:55+00:00",
+   "title": "@ClaudeDevs: 🏅 TSUMUGI（紡ぎ） explains the history behind a place from a photo. Claude reads the sign and checks mu…"
   }
  }
 }
