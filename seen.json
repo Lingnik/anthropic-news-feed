@@ -1193,6 +1193,12 @@
   "published": "2024-05-29T17:00:00.000Z",
   "title": "Jay Kreps appointed to Anthropic's Board of Directors"
  },
+ "https://www.anthropic.com/news/joint-statement-cryptography": {
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "first_seen": "2026-12-05T17:58:06.324734+00:00",
+  "published": "2026-12-05T00:00:00.000Z",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+ },
  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
   "first_seen": "2026-12-03T16:54:14.397700+00:00",

@@ -3,7 +3,14 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Fri, 04 Dec 2026 19:29:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
+</item>
 <item>
 <title>@ClaudeDevs: You can now remap most keyboard shortcuts. Press Cmd+/ (Ctrl+/ on Windows) to see them all.</title>
 <link>https://x.com/ClaudeDevs/status/2128934723670233490</link>
@@ -470,16 +477,5 @@ https://claude.com/form/projects</description>
 <description>Artifacts are easier to find again too.
 
 The threads panel now has a row at the top with the ones you recently opened, updated, or pinned. Each thread also shows thumbnails of its own artifacts, which you can turn off in the view settings.</description>
-</item>
-<item>
-<title>@ClaudeDevs: /btw and /fork work in projects now too.</title>
-<link>https://x.com/ClaudeDevs/status/2121375311183163778</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2121375311183163778</guid>
-<pubDate>Fri, 13 Nov 2026 22:51:02 +0000</pubDate>
-<description>/btw and /fork work in projects now too.
-
-If something else comes up while you're working, /btw gives it its own thread so your current one stays on topic.
-
-And if you want to try a different approach, /fork starts a new thread from the one you're in.</description>
 </item>
 </channel></rss>
