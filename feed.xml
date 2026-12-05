@@ -3,7 +3,34 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Thu, 03 Dec 2026 23:37:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 19:29:26 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: You can now remap most keyboard shortcuts. Press Cmd+/ (Ctrl+/ on Windows) to see them all.</title>
+<link>https://x.com/ClaudeDevs/status/2128934723670233490</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128934723670233490</guid>
+<pubDate>Fri, 04 Dec 2026 19:29:26 +0000</pubDate>
+<description>You can now remap most keyboard shortcuts. Press Cmd+/ (Ctrl+/ on Windows) to see them all.
+
+The browser, terminal, and side chats can now shrink to a mini view in the corner, so you can keep an eye on them while you work.</description>
+</item>
+<item>
+<title>@ClaudeDevs: You don't need a folder or repo to get started. Sessions without a folder now preview the pages, im…</title>
+<link>https://x.com/ClaudeDevs/status/2128934725549224160</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128934725549224160</guid>
+<pubDate>Fri, 04 Dec 2026 19:29:26 +0000</pubDate>
+<description>You don't need a folder or repo to get started. Sessions without a folder now preview the pages, images, and PDFs Claude makes, and cloud sessions can start without a repo.
+
+Last but not least, worktrees are about 35% faster to create on Windows. Update the app to try it all!</description>
+</item>
+<item>
+<title>@ClaudeDevs: We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new.</title>
+<link>https://x.com/ClaudeDevs/status/2128934718662172914</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128934718662172914</guid>
+<pubDate>Fri, 04 Dec 2026 19:29:25 +0000</pubDate>
+<description>We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new.
+
+First, Claude can now draft your CLAUDE.md for you, and you can edit it right in the app, along with memory and settings.json. On paid plans, for local folders.</description>
+</item>
 <item>
 <title>@ClaudeDevs: Meet the winners of Built with Claude Japan 2026! Builders submitted 225 projects, from tools for s…</title>
 <link>https://x.com/ClaudeDevs/status/2128634866883604788</link>
@@ -454,32 +481,5 @@ The threads panel now has a row at the top with the ones you recently opened, up
 If something else comes up while you're working, /btw gives it its own thread so your current one stays on topic.
 
 And if you want to try a different approach, /fork starts a new thread from the one you're in.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can also set a reminder on any thread, or just ask Claude to remind you.</title>
-<link>https://x.com/ClaudeDevs/status/2121375312965751211</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2121375312965751211</guid>
-<pubDate>Fri, 13 Nov 2026 22:51:02 +0000</pubDate>
-<description>You can also set a reminder on any thread, or just ask Claude to remind you.
-
-The thread moves out of your way until then. When it's time, it moves back and Claude brings it up in the project chat.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can now share an individual thread as a read-only link with anyone who's signed in to Claude. </title>
-<link>https://x.com/ClaudeDevs/status/2121375314899296595</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2121375314899296595</guid>
-<pubDate>Fri, 13 Nov 2026 22:51:02 +0000</pubDate>
-<description>You can now share an individual thread as a read-only link with anyone who's signed in to Claude. 
-
-Open the thread's menu and pick Share! Threads that had access to your computer can't be shared.</description>
-</item>
-<item>
-<title>@ClaudeDevs: We've made some big updates to Projects in Claude Code!</title>
-<link>https://x.com/ClaudeDevs/status/2121375309287301360</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2121375309287301360</guid>
-<pubDate>Fri, 13 Nov 2026 22:51:01 +0000</pubDate>
-<description>We've made some big updates to Projects in Claude Code!
-
-In a project, Claude coordinates your tasks across parallel threads. The coordinator is now much more proactive. It answers your questions in the project chat and gives you updates on the status of your ongoing threads.</description>
 </item>
 </channel></rss>

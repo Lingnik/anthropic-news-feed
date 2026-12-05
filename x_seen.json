@@ -1,8 +1,8 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 1,
-   "max_id": "2128634870008328600"
+   "failures": 0,
+   "max_id": "2128934725549224160"
   }
  },
  "items": {
@@ -362,6 +362,27 @@
    "first_seen": "2026-12-04T09:09:49.677260+00:00",
    "published": "2026-12-03T23:37:55+00:00",
    "title": "@ClaudeDevs: 🏅 TSUMUGI（紡ぎ） explains the history behind a place from a photo. Claude reads the sign and checks mu…"
+  },
+  "https://x.com/ClaudeDevs/status/2128934718662172914": {
+   "account": "ClaudeDevs",
+   "description": "We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new.\n\nFirst, Claude can now draft your CLAUDE.md for you, and you can edit it right in the app, along with memory and settings.json. On paid plans, for local folders.",
+   "first_seen": "2026-12-05T00:57:51.689211+00:00",
+   "published": "2026-12-04T19:29:25+00:00",
+   "title": "@ClaudeDevs: We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new."
+  },
+  "https://x.com/ClaudeDevs/status/2128934723670233490": {
+   "account": "ClaudeDevs",
+   "description": "You can now remap most keyboard shortcuts. Press Cmd+/ (Ctrl+/ on Windows) to see them all.\n\nThe browser, terminal, and side chats can now shrink to a mini view in the corner, so you can keep an eye on them while you work.",
+   "first_seen": "2026-12-05T00:57:51.689211+00:00",
+   "published": "2026-12-04T19:29:26+00:00",
+   "title": "@ClaudeDevs: You can now remap most keyboard shortcuts. Press Cmd+/ (Ctrl+/ on Windows) to see them all."
+  },
+  "https://x.com/ClaudeDevs/status/2128934725549224160": {
+   "account": "ClaudeDevs",
+   "description": "You don't need a folder or repo to get started. Sessions without a folder now preview the pages, images, and PDFs Claude makes, and cloud sessions can start without a repo.\n\nLast but not least, worktrees are about 35% faster to create on Windows. Update the app to try it all!",
+   "first_seen": "2026-12-05T00:57:51.689211+00:00",
+   "published": "2026-12-04T19:29:26+00:00",
+   "title": "@ClaudeDevs: You don't need a folder or repo to get started. Sessions without a folder now preview the pages, im…"
   }
  }
 }
