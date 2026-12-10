@@ -1,8 +1,8 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 4,
-   "max_id": "2128934725549224160"
+   "failures": 0,
+   "max_id": "2130819224440553700"
   }
  },
  "items": {
@@ -383,6 +383,97 @@
    "first_seen": "2026-12-05T00:57:51.689211+00:00",
    "published": "2026-12-04T19:29:26+00:00",
    "title": "@ClaudeDevs: You don't need a folder or repo to get started. Sessions without a folder now preview the pages, im…"
+  },
+  "https://x.com/ClaudeDevs/status/2130359349377986909": {
+   "account": "ClaudeDevs",
+   "description": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.\n\nWAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity. \n\nhttps://claude.com/blog/workload-authorization-grant",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-08T17:50:23+00:00",
+   "title": "@ClaudeDevs: Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta."
+  },
+  "https://x.com/ClaudeDevs/status/2130359352934773075": {
+   "account": "ClaudeDevs",
+   "description": "WAG gives each agent its own short-lived credential instead of a shared API key or service account. \n\nSystems can see exactly which agent is calling, trace its actions, and grant only the access it needs.",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-08T17:50:24+00:00",
+   "title": "@ClaudeDevs: WAG gives each agent its own short-lived credential instead of a shared API key or service account. "
+  },
+  "https://x.com/ClaudeDevs/status/2130359354142474590": {
+   "account": "ClaudeDevs",
+   "description": "WAG is built on OAuth. Any agent platform, MCP server, API or identity provider can adopt it.\n\nLearn more: https://claude.com/blog/workload-authorization-grant",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-08T17:50:24+00:00",
+   "title": "@ClaudeDevs: WAG is built on OAuth. Any agent platform, MCP server, API or identity provider can adopt it."
+  },
+  "https://x.com/ClaudeDevs/status/2130377920824877172": {
+   "account": "ClaudeDevs",
+   "description": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-08T19:04:11+00:00",
+   "title": "@ClaudeDevs: Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We…"
+  },
+  "https://x.com/ClaudeDevs/status/2130723893526552608": {
+   "account": "ClaudeDevs",
+   "description": "We're expanding agent governance in self-hosted Claude Managed Agents with risk detection.\n\nYou can already keep credentials in vaults and pause an agent. Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or sending data outside your company.",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-09T17:58:57+00:00",
+   "title": "@ClaudeDevs: We're expanding agent governance in self-hosted Claude Managed Agents with risk detection."
+  },
+  "https://x.com/ClaudeDevs/status/2130723895657512983": {
+   "account": "ClaudeDevs",
+   "description": "When risk detection flags a session, it shows you what the agent did, the evidence, and a recommended fix.\n\nFor high-risk sessions, it can email you and pause agents automatically, if enabled. Pausing interrupts sessions and refuses new work until you resume the agents.",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-09T17:58:58+00:00",
+   "title": "@ClaudeDevs: When risk detection flags a session, it shows you what the agent did, the evidence, and a recommend…"
+  },
+  "https://x.com/ClaudeDevs/status/2130723897767272814": {
+   "account": "ClaudeDevs",
+   "description": "Risk detection is only available in self-hosted Claude Managed Agents, which is in private beta for eligible orgs. You can request access through your Anthropic account team.\n\nDocs: https://platform.claude.com/docs/en/managed-agents/self-hosted/risk-detection",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-09T17:58:58+00:00",
+   "title": "@ClaudeDevs: Risk detection is only available in self-hosted Claude Managed Agents, which is in private beta for…"
+  },
+  "https://x.com/ClaudeDevs/status/2130763921577726006": {
+   "account": "ClaudeDevs",
+   "description": "We're launching async tools on the Messages API and Claude Managed Agents.\n\nClaude can now keep working instead of waiting for tools to finish. Use async tools for work that takes minutes, like test suites, data ingestion jobs, and complex searches.",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-09T20:38:01+00:00",
+   "title": "@ClaudeDevs: We're launching async tools on the Messages API and Claude Managed Agents."
+  },
+  "https://x.com/ClaudeDevs/status/2130763924232679832": {
+   "account": "ClaudeDevs",
+   "description": "On the Messages API, custom tools you define can run async.\n\nAdd the wait tool, answer a long-running tool call with `status: \"running\"`, and send the real result for the same call later. You can send a message to steer Claude while the call runs.\n\nDocs: https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-09T20:38:01+00:00",
+   "title": "@ClaudeDevs: On the Messages API, custom tools you define can run async."
+  },
+  "https://x.com/ClaudeDevs/status/2130763926438822031": {
+   "account": "ClaudeDevs",
+   "description": "Async tools are in public beta for Claude Managed Agents.\n\nEnable `async_tools` when you create a session, and the agent can respond to your messages while built-in, MCP, and custom tools run.\n\nDocs: https://platform.claude.com/docs/en/managed-agents/async-tools",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-09T20:38:02+00:00",
+   "title": "@ClaudeDevs: Async tools are in public beta for Claude Managed Agents."
+  },
+  "https://x.com/ClaudeDevs/status/2130803209757458886": {
+   "account": "ClaudeDevs",
+   "description": "From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds.\n\nWe wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.\n\nhttps://claude.dev/blog/our-prs-doubled-every-45-days/",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-09T23:14:08+00:00",
+   "title": "@ClaudeDevs: From June to October we merged 7x as many changes across Claude Code and our apps, while our revert…"
+  },
+  "https://x.com/ClaudeDevs/status/2130819221160431840": {
+   "account": "ClaudeDevs",
+   "description": "Auto mode in Claude Managed Agents reviews built-in and MCP tool calls before they run, so you don't have to approve each one.\n\nToday we're launching auto mode support for custom tools. Your app gets the result in `evaluated_permission`, so it knows whether to run the call.",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-10T00:17:45+00:00",
+   "title": "@ClaudeDevs: Auto mode in Claude Managed Agents reviews built-in and MCP tool calls before they run, so you don'…"
+  },
+  "https://x.com/ClaudeDevs/status/2130819224440553700": {
+   "account": "ClaudeDevs",
+   "description": "Set a custom tool's `permission_policy` to `auto`, and only run calls that come back as `allow` or that you approve.\n\nIn public beta. Update your SDK first, since older tool runners can run every custom tool call.\n\nDocs: https://platform.claude.com/docs/en/managed-agents/permission-policies#custom-tools",
+   "first_seen": "2026-12-10T05:43:04.922676+00:00",
+   "published": "2026-12-10T00:17:46+00:00",
+   "title": "@ClaudeDevs: Set a custom tool's `permission_policy` to `auto`, and only run calls that come back as `allow` or…"
   }
  }
 }
