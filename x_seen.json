@@ -1,8 +1,8 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 1,
-   "max_id": "2130819224440553700"
+   "failures": 0,
+   "max_id": "2131114535163658399"
   }
  },
  "items": {
@@ -474,6 +474,34 @@
    "first_seen": "2026-12-10T05:43:04.922676+00:00",
    "published": "2026-12-10T00:17:46+00:00",
    "title": "@ClaudeDevs: Set a custom tool's `permission_policy` to `auto`, and only run calls that come back as `allow` or…"
+  },
+  "https://x.com/ClaudeDevs/status/2131092474659541373": {
+   "account": "ClaudeDevs",
+   "description": "If you're trying Claude Duet today, it also works with Claude Code!\n\nIt can start new sessions and message the ones already running, in the cloud or locally through Remote Control. Just tell it to hand a bug report over to Claude Code, or check how your refactor is going.",
+   "first_seen": "2026-12-11T11:10:38.072000+00:00",
+   "published": "2026-12-10T18:23:34+00:00",
+   "title": "@ClaudeDevs: If you're trying Claude Duet today, it also works with Claude Code!"
+  },
+  "https://x.com/ClaudeDevs/status/2131114528100237504": {
+   "account": "ClaudeDevs",
+   "description": "We've had questions about how to set up Claude Approvals (in beta on Team and Enterprise plans).\n\nYou can start with a policy file that sets which PRs Claude can approve and who signs off. Run it in observe mode to see what it would decide on real PRs before you enforce it.",
+   "first_seen": "2026-12-11T11:10:38.072000+00:00",
+   "published": "2026-12-10T19:51:12+00:00",
+   "title": "@ClaudeDevs: We've had questions about how to set up Claude Approvals (in beta on Team and Enterprise plans)."
+  },
+  "https://x.com/ClaudeDevs/status/2131114531279741384": {
+   "account": "ClaudeDevs",
+   "description": "Next, add rules for specific parts of your codebase. Here, PRs need two people, and `payments/` needs someone from that team. Claude comments but can't approve.\n\nIf you have a CODEOWNERS file, ask Claude Code to draft a policy from it.\nSetup: https://code.claude.com/docs/en/approvals-setup",
+   "first_seen": "2026-12-11T11:10:38.072000+00:00",
+   "published": "2026-12-10T19:51:13+00:00",
+   "title": "@ClaudeDevs: Next, add rules for specific parts of your codebase. Here, PRs need two people, and `payments/` nee…"
+  },
+  "https://x.com/ClaudeDevs/status/2131114535163658399": {
+   "account": "ClaudeDevs",
+   "description": "You can also let Claude approve low-risk PRs by adding a classifier, a prompt that rates each PR's risk.\n\nHere, low-risk PRs that pass Code Review don't need a second person. Payments changes always need two people.\n\nHow Anthropic uses it: https://claude.dev/blog/our-prs-doubled-every-45-days/",
+   "first_seen": "2026-12-11T11:10:38.072000+00:00",
+   "published": "2026-12-10T19:51:14+00:00",
+   "title": "@ClaudeDevs: You can also let Claude approve low-risk PRs by adding a classifier, a prompt that rates each PR's…"
   }
  }
 }

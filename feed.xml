@@ -3,7 +3,46 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Thu, 10 Dec 2026 00:17:46 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 19:51:14 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: You can also let Claude approve low-risk PRs by adding a classifier, a prompt that rates each PR's…</title>
+<link>https://x.com/ClaudeDevs/status/2131114535163658399</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131114535163658399</guid>
+<pubDate>Thu, 10 Dec 2026 19:51:14 +0000</pubDate>
+<description>You can also let Claude approve low-risk PRs by adding a classifier, a prompt that rates each PR's risk.
+
+Here, low-risk PRs that pass Code Review don't need a second person. Payments changes always need two people.
+
+How Anthropic uses it: https://claude.dev/blog/our-prs-doubled-every-45-days/</description>
+</item>
+<item>
+<title>@ClaudeDevs: Next, add rules for specific parts of your codebase. Here, PRs need two people, and `payments/` nee…</title>
+<link>https://x.com/ClaudeDevs/status/2131114531279741384</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131114531279741384</guid>
+<pubDate>Thu, 10 Dec 2026 19:51:13 +0000</pubDate>
+<description>Next, add rules for specific parts of your codebase. Here, PRs need two people, and `payments/` needs someone from that team. Claude comments but can't approve.
+
+If you have a CODEOWNERS file, ask Claude Code to draft a policy from it.
+Setup: https://code.claude.com/docs/en/approvals-setup</description>
+</item>
+<item>
+<title>@ClaudeDevs: We've had questions about how to set up Claude Approvals (in beta on Team and Enterprise plans).</title>
+<link>https://x.com/ClaudeDevs/status/2131114528100237504</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131114528100237504</guid>
+<pubDate>Thu, 10 Dec 2026 19:51:12 +0000</pubDate>
+<description>We've had questions about how to set up Claude Approvals (in beta on Team and Enterprise plans).
+
+You can start with a policy file that sets which PRs Claude can approve and who signs off. Run it in observe mode to see what it would decide on real PRs before you enforce it.</description>
+</item>
+<item>
+<title>@ClaudeDevs: If you're trying Claude Duet today, it also works with Claude Code!</title>
+<link>https://x.com/ClaudeDevs/status/2131092474659541373</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131092474659541373</guid>
+<pubDate>Thu, 10 Dec 2026 18:23:34 +0000</pubDate>
+<description>If you're trying Claude Duet today, it also works with Claude Code!
+
+It can start new sessions and message the ones already running, in the cloud or locally through Remote Control. Just tell it to hand a bug report over to Claude Code, or check how your refactor is going.</description>
+</item>
 <item>
 <title>@ClaudeDevs: Set a custom tool's `permission_policy` to `auto`, and only run calls that come back as `allow` or…</title>
 <link>https://x.com/ClaudeDevs/status/2130819224440553700</link>
@@ -23,6 +62,13 @@ Docs: https://platform.claude.com/docs/en/managed-agents/permission-policies#cus
 <description>Auto mode in Claude Managed Agents reviews built-in and MCP tool calls before they run, so you don't have to approve each one.
 
 Today we're launching auto mode support for custom tools. Your app gets the result in `evaluated_permission`, so it knows whether to run the call.</description>
+</item>
+<item>
+<title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+<link>https://www.anthropic.com/news/risk-report-updates</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
 </item>
 <item>
 <title>@ClaudeDevs: From June to October we merged 7x as many changes across Claude Code and our apps, while our revert…</title>
@@ -439,46 +485,5 @@ Read more: https://claude.com/resources/articles/introducing-claude-ship</descri
 <description>Introducing Claude Ship (beta): Claude can review your pull requests, work on fixes, and approve the ones your team's policy allows.
 
 The goal is to help you ship code as fast as you can write it.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Try it on your next PR: update Claude Code and run /ship. It's rolling out in the CLI and desktop a…</title>
-<link>https://x.com/ClaudeDevs/status/2124959438175981965</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2124959438175981965</guid>
-<pubDate>Mon, 23 Nov 2026 20:13:04 +0000</pubDate>
-<description>Try it on your next PR: update Claude Code and run /ship. It's rolling out in the CLI and desktop app now.
-
-Claude opens the PR, reviews your change, and works on feedback and failing checks. Your permissions and branch rules still decide what can merge.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Zero data retention with Enterprise Frontier Safeguards is now in public beta for eligible orgs on…</title>
-<link>https://x.com/ClaudeDevs/status/2124930253344948518</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2124930253344948518</guid>
-<pubDate>Mon, 23 Nov 2026 18:17:06 +0000</pubDate>
-<description>Zero data retention with Enterprise Frontier Safeguards is now in public beta for eligible orgs on the Claude Platform.
-
-Encrypted copies of your Messages API traffic go to your own cloud storage. Automated checks look for misuse and flag serious risks for your team to review.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can turn it on per workspace in the Claude Console. It covers every Messages API request in tha…</title>
-<link>https://x.com/ClaudeDevs/status/2124930255777591454</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2124930255777591454</guid>
-<pubDate>Mon, 23 Nov 2026 18:17:06 +0000</pubDate>
-<description>You can turn it on per workspace in the Claude Console. It covers every Messages API request in that workspace, on any model.
-
-Docs: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview</description>
-</item>
-<item>
-<title>Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>
-<link>https://www.anthropic.com/news/ipo-close</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/ipo-close</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-<description>Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.</description>
-</item>
-<item>
-<title>Anthropic prices initial public offering</title>
-<link>https://www.anthropic.com/news/anthropic-prices-initial-public-offering</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/anthropic-prices-initial-public-offering</guid>
-<pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-<description>Today Anthropic, PBC priced its initial public offering of its Class A common stock.</description>
 </item>
 </channel></rss>

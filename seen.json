@@ -1493,6 +1493,12 @@
   "published": "2026-02-24T14:59:00.000Z",
   "title": "Responsible Scaling Policy Version 3.0"
  },
+ "https://www.anthropic.com/news/risk-report-updates": {
+  "description": "We\u2019re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+  "first_seen": "2026-12-11T11:10:38.223465+00:00",
+  "published": "2026-12-10T00:00:00.000Z",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+ },
  "https://www.anthropic.com/news/roadshow-launch": {
   "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
   "first_seen": "2026-11-10T13:18:46.265064+00:00",
