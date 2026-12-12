@@ -2,7 +2,7 @@
  "accounts": {
   "ClaudeDevs": {
    "failures": 0,
-   "max_id": "2131114535163658399"
+   "max_id": "2131425761982861679"
   }
  },
  "items": {
@@ -502,6 +502,27 @@
    "first_seen": "2026-12-11T11:10:38.072000+00:00",
    "published": "2026-12-10T19:51:14+00:00",
    "title": "@ClaudeDevs: You can also let Claude approve low-risk PRs by adding a classifier, a prompt that rates each PR's…"
+  },
+  "https://x.com/ClaudeDevs/status/2131425756920304017": {
+   "account": "ClaudeDevs",
+   "description": "We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on https://status.claude.com/",
+   "first_seen": "2026-12-12T04:11:13.876730+00:00",
+   "published": "2026-12-11T16:27:55+00:00",
+   "title": "@ClaudeDevs: We're rolling out a new way of sharing the data on the Claude status page. It's now based on the sh…"
+  },
+  "https://x.com/ClaudeDevs/status/2131425760670064870": {
+   "account": "ClaudeDevs",
+   "description": "We now take buckets of five minutes, and in them we divide the number of successful requests by the total. We then average the buckets. Server errors count as failures, including capacity errors (HTTP 529), whereas we leave out client errors (HTTP 4xx) from the total.",
+   "first_seen": "2026-12-12T04:11:13.876730+00:00",
+   "published": "2026-12-11T16:27:55+00:00",
+   "title": "@ClaudeDevs: We now take buckets of five minutes, and in them we divide the number of successful requests by the…"
+  },
+  "https://x.com/ClaudeDevs/status/2131425761982861679": {
+   "account": "ClaudeDevs",
+   "description": "We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, which you can see at https://status.claude.com. The data behind the page goes back up to 12 months and is public at https://assets.claude.ai/statuspage/availability.json",
+   "first_seen": "2026-12-12T04:11:13.876730+00:00",
+   "published": "2026-12-11T16:27:56+00:00",
+   "title": "@ClaudeDevs: We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, wh…"
   }
  }
 }

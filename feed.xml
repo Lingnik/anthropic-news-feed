@@ -3,7 +3,28 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Thu, 10 Dec 2026 19:51:14 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 16:27:56 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, wh…</title>
+<link>https://x.com/ClaudeDevs/status/2131425761982861679</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131425761982861679</guid>
+<pubDate>Fri, 11 Dec 2026 16:27:56 +0000</pubDate>
+<description>We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, which you can see at https://status.claude.com. The data behind the page goes back up to 12 months and is public at https://assets.claude.ai/statuspage/availability.json</description>
+</item>
+<item>
+<title>@ClaudeDevs: We're rolling out a new way of sharing the data on the Claude status page. It's now based on the sh…</title>
+<link>https://x.com/ClaudeDevs/status/2131425756920304017</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131425756920304017</guid>
+<pubDate>Fri, 11 Dec 2026 16:27:55 +0000</pubDate>
+<description>We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on https://status.claude.com/</description>
+</item>
+<item>
+<title>@ClaudeDevs: We now take buckets of five minutes, and in them we divide the number of successful requests by the…</title>
+<link>https://x.com/ClaudeDevs/status/2131425760670064870</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131425760670064870</guid>
+<pubDate>Fri, 11 Dec 2026 16:27:55 +0000</pubDate>
+<description>We now take buckets of five minutes, and in them we divide the number of successful requests by the total. We then average the buckets. Server errors count as failures, including capacity errors (HTTP 529), whereas we leave out client errors (HTTP 4xx) from the total.</description>
+</item>
 <item>
 <title>@ClaudeDevs: You can also let Claude approve low-risk PRs by adding a classifier, a prompt that rates each PR's…</title>
 <link>https://x.com/ClaudeDevs/status/2131114535163658399</link>
@@ -456,34 +477,5 @@ We’re bringing more of these agentic capabilities to Claude with Skills over M
 @jess__yan, @_hi_mc, and @RLanceMartin tell the product iteration story of how we redesigned its architecture.
 
 Watch the full conversation: https://youtu.be/8Aoq6mJeAXI</description>
-</item>
-<item>
-<title>@ClaudeDevs: We've redesigned the side panel in Claude Code on desktop.</title>
-<link>https://x.com/ClaudeDevs/status/2124978802006851961</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2124978802006851961</guid>
-<pubDate>Mon, 23 Nov 2026 21:30:01 +0000</pubDate>
-<description>We've redesigned the side panel in Claude Code on desktop.
-
-Files, Changes, Terminal and your other tools now open as tabs beside your session. You can still move a tab to see several at once, or pop it out into its own window.
-
-Rolling out on Mac. Windows and Linux coming soon!</description>
-</item>
-<item>
-<title>@ClaudeDevs: On Team and Enterprise, admins can turn it on for a whole repo, so it runs on your team's PRs with…</title>
-<link>https://x.com/ClaudeDevs/status/2124959440772137337</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2124959440772137337</guid>
-<pubDate>Mon, 23 Nov 2026 20:13:05 +0000</pubDate>
-<description>On Team and Enterprise, admins can turn it on for a whole repo, so it runs on your team's PRs with no /ship needed. Your approval policy lives in the repo like a smarter CODEOWNERS file.
-
-Read more: https://claude.com/resources/articles/introducing-claude-ship</description>
-</item>
-<item>
-<title>@ClaudeDevs: Introducing Claude Ship (beta): Claude can review your pull requests, work on fixes, and approve th…</title>
-<link>https://x.com/ClaudeDevs/status/2124959436640858475</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2124959436640858475</guid>
-<pubDate>Mon, 23 Nov 2026 20:13:04 +0000</pubDate>
-<description>Introducing Claude Ship (beta): Claude can review your pull requests, work on fixes, and approve the ones your team's policy allows.
-
-The goal is to help you ship code as fast as you can write it.</description>
 </item>
 </channel></rss>
