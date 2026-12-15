@@ -3,7 +3,14 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Fri, 11 Dec 2026 16:27:56 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 11:26:37 +0000</lastBuildDate>
+<item>
+<title>Physical AI</title>
+<link>https://www.anthropic.com/news/physical-ai</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/physical-ai</guid>
+<pubDate>Tue, 15 Dec 2026 11:26:37 +0000</pubDate>
+<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
+</item>
 <item>
 <title>@ClaudeDevs: We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, wh…</title>
 <link>https://x.com/ClaudeDevs/status/2131425761982861679</link>
@@ -466,16 +473,5 @@ File Uploads is also rolling out soon. Claude will be able to send PDFs, spreads
 <description>MCP turns two! What started as a protocol for connecting AI apps to tools and data is evolving to standardize how agents communicate and orchestrate work.
 
 We’re bringing more of these agentic capabilities to Claude with Skills over MCP and Tasks.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Claude Managed Agents is our platform for developers to build agents that are intelligent and secur…</title>
-<link>https://x.com/ClaudeDevs/status/2125277263314792687</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2125277263314792687</guid>
-<pubDate>Tue, 24 Nov 2026 17:15:59 +0000</pubDate>
-<description>Claude Managed Agents is our platform for developers to build agents that are intelligent and secure.
-
-@jess__yan, @_hi_mc, and @RLanceMartin tell the product iteration story of how we redesigned its architecture.
-
-Watch the full conversation: https://youtu.be/8Aoq6mJeAXI</description>
 </item>
 </channel></rss>
