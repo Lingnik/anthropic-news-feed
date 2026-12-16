@@ -1,8 +1,8 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 4,
-   "max_id": "2131425761982861679"
+   "failures": 0,
+   "max_id": "2132951645374091364"
   }
  },
  "items": {
@@ -523,6 +523,90 @@
    "first_seen": "2026-12-12T04:11:13.876730+00:00",
    "published": "2026-12-11T16:27:56+00:00",
    "title": "@ClaudeDevs: We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, wh…"
+  },
+  "https://x.com/ClaudeDevs/status/2132513194094846332": {
+   "account": "ClaudeDevs",
+   "description": "Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.\n\nClaude writes the summary before your context fills up, so it's usually ready when you need it. This can use slightly more of your plan, and you can turn it off in /config.",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-14T16:29:00+00:00",
+   "title": "@ClaudeDevs: Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less."
+  },
+  "https://x.com/ClaudeDevs/status/2132513196275884514": {
+   "account": "ClaudeDevs",
+   "description": "You can still see the usual wait if one very large turn fills up the context.\n\nIt's on by default for Pro, Max, Ultra and Team in the terminal and desktop app, but not in cloud sessions yet. On desktop, set precomputeCompactionEnabled to false in settings.json to turn it off.",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-14T16:29:00+00:00",
+   "title": "@ClaudeDevs: You can still see the usual wait if one very large turn fills up the context."
+  },
+  "https://x.com/ClaudeDevs/status/2132616929240309832": {
+   "account": "ClaudeDevs",
+   "description": "Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, people had created over 4.6M docs.\n\nClaude spent two weeks hammering our staging environment and fixing what broke.\n\nHow we built it, and how to run your own: https://claude.dev/blog/chaos-loop-claude-docs-launch/",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-14T23:21:12+00:00",
+   "title": "@ClaudeDevs: Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, peo…"
+  },
+  "https://x.com/ClaudeDevs/status/2132635379463537078": {
+   "account": "ClaudeDevs",
+   "description": "We're making it easier to build your own code review evals.\n\n/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed.",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T00:34:31+00:00",
+   "title": "@ClaudeDevs: We're making it easier to build your own code review evals."
+  },
+  "https://x.com/ClaudeDevs/status/2132635381321416875": {
+   "account": "ClaudeDevs",
+   "description": "Use it to test /code-review on your own code before you roll it out to your team.\n\nIf the review misses a bug, add a rule to REVIEW.md and run the eval again to see if the rule helped.",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T00:34:32+00:00",
+   "title": "@ClaudeDevs: Use it to test /code-review on your own code before you roll it out to your team."
+  },
+  "https://x.com/ClaudeDevs/status/2132635383141949778": {
+   "account": "ClaudeDevs",
+   "description": "To start, run /eval-builder in your repo. Claude finds PRs that introduced a bug you later fixed and builds a test set.\n\nIt can test Claude Approvals classifiers too.\n\nIn public beta with a Claude subscription. Evals count toward your usage: https://code.claude.com/docs/en/eval-builder",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T00:34:32+00:00",
+   "title": "@ClaudeDevs: To start, run /eval-builder in your repo. Claude finds PRs that introduced a bug you later fixed an…"
+  },
+  "https://x.com/ClaudeDevs/status/2132891939620225367": {
+   "account": "ClaudeDevs",
+   "description": "Claude Code can help you build evals and hill climb on them.\n\nLearn how both techniques work and how to fix five common problems.",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T17:34:00+00:00",
+   "title": "@ClaudeDevs: Claude Code can help you build evals and hill climb on them."
+  },
+  "https://x.com/ClaudeDevs/status/2132891940001849471": {
+   "account": "ClaudeDevs",
+   "description": "If your app uses the Claude API, start with /claude-api build-eval in Claude Code, then run /claude-api hillclimb.\n\nRead the article: https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T17:34:00+00:00",
+   "title": "@ClaudeDevs: If your app uses the Claude API, start with /claude-api build-eval in Claude Code, then run /claude…"
+  },
+  "https://x.com/ClaudeDevs/status/2132898547737796963": {
+   "account": "ClaudeDevs",
+   "description": "we got a legendary pebble named Brenda 🥹 what did everyone else get?",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T18:00:15+00:00",
+   "title": "@ClaudeDevs: we got a legendary pebble named Brenda 🥹 what did everyone else get?"
+  },
+  "https://x.com/ClaudeDevs/status/2132911536733602047": {
+   "account": "ClaudeDevs",
+   "description": "Broadcast mode is now in beta in the Claude desktop app.\n\nIt hides sensitive details on screen, like emails, IPs, billing, recent logins, and API keys, including ones pasted into chat. It may not catch everything.\n\nTurn it on in Settings under Desktop app.",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T18:51:52+00:00",
+   "title": "@ClaudeDevs: Broadcast mode is now in beta in the Claude desktop app."
+  },
+  "https://x.com/ClaudeDevs/status/2132951643415367772": {
+   "account": "ClaudeDevs",
+   "description": "You can now have a voice conversation with Claude Code!\n\nPress the sound wave button and talk through what you want to build or change. Claude answers out loud and passes it to your session.\n\nIn beta for Pro, Max, Ultra, and Team plans, on desktop and web.",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T21:31:14+00:00",
+   "title": "@ClaudeDevs: You can now have a voice conversation with Claude Code!"
+  },
+  "https://x.com/ClaudeDevs/status/2132951645374091364": {
+   "account": "ClaudeDevs",
+   "description": "This works in the latest Claude desktop app and on https://claude.ai/code in Chrome, Safari, Edge, and Opera. It's not available in the terminal, VS Code, or the mobile apps yet.\n\nYou still approve permission prompts and plans on screen.",
+   "first_seen": "2026-12-16T05:14:19.591342+00:00",
+   "published": "2026-12-15T21:31:15+00:00",
+   "title": "@ClaudeDevs: This works in the latest Claude desktop app and on https://claude.ai/code in Chrome, Safari, Edge,…"
   }
  }
 }

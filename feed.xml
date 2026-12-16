@@ -3,13 +3,141 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Tue, 15 Dec 2026 11:26:37 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 21:31:15 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: This works in the latest Claude desktop app and on https://claude.ai/code in Chrome, Safari, Edge,…</title>
+<link>https://x.com/ClaudeDevs/status/2132951645374091364</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132951645374091364</guid>
+<pubDate>Tue, 15 Dec 2026 21:31:15 +0000</pubDate>
+<description>This works in the latest Claude desktop app and on https://claude.ai/code in Chrome, Safari, Edge, and Opera. It's not available in the terminal, VS Code, or the mobile apps yet.
+
+You still approve permission prompts and plans on screen.</description>
+</item>
+<item>
+<title>@ClaudeDevs: You can now have a voice conversation with Claude Code!</title>
+<link>https://x.com/ClaudeDevs/status/2132951643415367772</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132951643415367772</guid>
+<pubDate>Tue, 15 Dec 2026 21:31:14 +0000</pubDate>
+<description>You can now have a voice conversation with Claude Code!
+
+Press the sound wave button and talk through what you want to build or change. Claude answers out loud and passes it to your session.
+
+In beta for Pro, Max, Ultra, and Team plans, on desktop and web.</description>
+</item>
+<item>
+<title>@ClaudeDevs: Broadcast mode is now in beta in the Claude desktop app.</title>
+<link>https://x.com/ClaudeDevs/status/2132911536733602047</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132911536733602047</guid>
+<pubDate>Tue, 15 Dec 2026 18:51:52 +0000</pubDate>
+<description>Broadcast mode is now in beta in the Claude desktop app.
+
+It hides sensitive details on screen, like emails, IPs, billing, recent logins, and API keys, including ones pasted into chat. It may not catch everything.
+
+Turn it on in Settings under Desktop app.</description>
+</item>
+<item>
+<title>@ClaudeDevs: we got a legendary pebble named Brenda 🥹 what did everyone else get?</title>
+<link>https://x.com/ClaudeDevs/status/2132898547737796963</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132898547737796963</guid>
+<pubDate>Tue, 15 Dec 2026 18:00:15 +0000</pubDate>
+<description>we got a legendary pebble named Brenda 🥹 what did everyone else get?</description>
+</item>
+<item>
+<title>@ClaudeDevs: Claude Code can help you build evals and hill climb on them.</title>
+<link>https://x.com/ClaudeDevs/status/2132891939620225367</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132891939620225367</guid>
+<pubDate>Tue, 15 Dec 2026 17:34:00 +0000</pubDate>
+<description>Claude Code can help you build evals and hill climb on them.
+
+Learn how both techniques work and how to fix five common problems.</description>
+</item>
+<item>
+<title>@ClaudeDevs: If your app uses the Claude API, start with /claude-api build-eval in Claude Code, then run /claude…</title>
+<link>https://x.com/ClaudeDevs/status/2132891940001849471</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132891940001849471</guid>
+<pubDate>Tue, 15 Dec 2026 17:34:00 +0000</pubDate>
+<description>If your app uses the Claude API, start with /claude-api build-eval in Claude Code, then run /claude-api hillclimb.
+
+Read the article: https://claude.dev/blog/automating-eval-design-and-hillclimbing/</description>
+</item>
 <item>
 <title>Physical AI</title>
 <link>https://www.anthropic.com/news/physical-ai</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/physical-ai</guid>
 <pubDate>Tue, 15 Dec 2026 11:26:37 +0000</pubDate>
 <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
+</item>
+<item>
+<title>@ClaudeDevs: Use it to test /code-review on your own code before you roll it out to your team.</title>
+<link>https://x.com/ClaudeDevs/status/2132635381321416875</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132635381321416875</guid>
+<pubDate>Tue, 15 Dec 2026 00:34:32 +0000</pubDate>
+<description>Use it to test /code-review on your own code before you roll it out to your team.
+
+If the review misses a bug, add a rule to REVIEW.md and run the eval again to see if the rule helped.</description>
+</item>
+<item>
+<title>@ClaudeDevs: To start, run /eval-builder in your repo. Claude finds PRs that introduced a bug you later fixed an…</title>
+<link>https://x.com/ClaudeDevs/status/2132635383141949778</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132635383141949778</guid>
+<pubDate>Tue, 15 Dec 2026 00:34:32 +0000</pubDate>
+<description>To start, run /eval-builder in your repo. Claude finds PRs that introduced a bug you later fixed and builds a test set.
+
+It can test Claude Approvals classifiers too.
+
+In public beta with a Claude subscription. Evals count toward your usage: https://code.claude.com/docs/en/eval-builder</description>
+</item>
+<item>
+<title>@ClaudeDevs: We're making it easier to build your own code review evals.</title>
+<link>https://x.com/ClaudeDevs/status/2132635379463537078</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132635379463537078</guid>
+<pubDate>Tue, 15 Dec 2026 00:34:31 +0000</pubDate>
+<description>We're making it easier to build your own code review evals.
+
+/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed.</description>
+</item>
+<item>
+<title>Disrupting a deceptive recruitment operation</title>
+<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</description>
+</item>
+<item>
+<title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+<link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
+</item>
+<item>
+<title>@ClaudeDevs: Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, peo…</title>
+<link>https://x.com/ClaudeDevs/status/2132616929240309832</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132616929240309832</guid>
+<pubDate>Mon, 14 Dec 2026 23:21:12 +0000</pubDate>
+<description>Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, people had created over 4.6M docs.
+
+Claude spent two weeks hammering our staging environment and fixing what broke.
+
+How we built it, and how to run your own: https://claude.dev/blog/chaos-loop-claude-docs-launch/</description>
+</item>
+<item>
+<title>@ClaudeDevs: Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.</title>
+<link>https://x.com/ClaudeDevs/status/2132513194094846332</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132513194094846332</guid>
+<pubDate>Mon, 14 Dec 2026 16:29:00 +0000</pubDate>
+<description>Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.
+
+Claude writes the summary before your context fills up, so it's usually ready when you need it. This can use slightly more of your plan, and you can turn it off in /config.</description>
+</item>
+<item>
+<title>@ClaudeDevs: You can still see the usual wait if one very large turn fills up the context.</title>
+<link>https://x.com/ClaudeDevs/status/2132513196275884514</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132513196275884514</guid>
+<pubDate>Mon, 14 Dec 2026 16:29:00 +0000</pubDate>
+<description>You can still see the usual wait if one very large turn fills up the context.
+
+It's on by default for Pro, Max, Ultra and Team in the terminal and desktop app, but not in cloud sessions yet. On desktop, set precomputeCompactionEnabled to false in settings.json to turn it off.</description>
 </item>
 <item>
 <title>@ClaudeDevs: We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, wh…</title>
@@ -340,138 +468,5 @@ Your agents run with the IAM policies, audit logs, and infra you already use on 
 <description>Auto-connect is our implementation of Enterprise-Managed Auth (EMA) in Claude. EMA is an official MCP extension.
 
 Learn more: https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization</description>
-</item>
-<item>
-<title>@ClaudeDevs: Claude as the trusted issuer for auto-connect is now generally available on Team and Enterprise pla…</title>
-<link>https://x.com/ClaudeDevs/status/2127839008151736748</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127839008151736748</guid>
-<pubDate>Tue, 01 Dec 2026 18:55:27 +0000</pubDate>
-<description>Claude as the trusted issuer for auto-connect is now generally available on Team and Enterprise plans.
-
-Add support to your plugin so teams can automatically connect to it when they log in to Claude.
-
-Start building: https://claude.com/docs/connectors/building/enterprise-managed-auth</description>
-</item>
-<item>
-<title>@ClaudeDevs: We first made auto-connect available through supported identity providers (IdPs). Now it's also gen…</title>
-<link>https://x.com/ClaudeDevs/status/2127839009951133946</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127839009951133946</guid>
-<pubDate>Tue, 01 Dec 2026 18:55:27 +0000</pubDate>
-<description>We first made auto-connect available through supported identity providers (IdPs). Now it's also generally available with Claude as the trusted issuer, so teams can auto-connect to plugins even if their IdP isn’t supported.</description>
-</item>
-<item>
-<title>@ClaudeDevs: We've just expanded the Claude Code Projects public beta to Team and Enterprise.</title>
-<link>https://x.com/ClaudeDevs/status/2127508383783903626</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127508383783903626</guid>
-<pubDate>Mon, 30 Nov 2026 21:01:40 +0000</pubDate>
-<description>We've just expanded the Claude Code Projects public beta to Team and Enterprise.
-
-To get started, an Owner needs to turn it on for your organization. You can find it in Organization settings &gt; Projects and turn on Project coordinator, or go to https://claude.ai/admin-settings/projects</description>
-</item>
-<item>
-<title>@ClaudeDevs: A Project is one ongoing conversation where Claude coordinates the work for you, running each task…</title>
-<link>https://x.com/ClaudeDevs/status/2127508385369370627</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127508385369370627</guid>
-<pubDate>Mon, 30 Nov 2026 21:01:40 +0000</pubDate>
-<description>A Project is one ongoing conversation where Claude coordinates the work for you, running each task as its own thread in parallel.
-
-Read more in our docs: https://code.claude.com/docs/en/claude-projects</description>
-</item>
-<item>
-<title>@ClaudeDevs: The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of to…</title>
-<link>https://x.com/ClaudeDevs/status/2127487264725094540</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127487264725094540</guid>
-<pubDate>Mon, 30 Nov 2026 19:37:45 +0000</pubDate>
-<description>The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of tokens, and the GitHub Action doesn't support subscription sign-in.
-
-/plugin install claude-security@claude-plugins-official
-
-Docs: https://code.claude.com/docs/en/claude-security</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull…</title>
-<link>https://x.com/ClaudeDevs/status/2127487260300079139</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127487260300079139</guid>
-<pubDate>Mon, 30 Nov 2026 19:37:44 +0000</pubDate>
-<description>You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull requests for vulnerabilities, suggests fixes you can commit, and can block the merge.
-
-You can also triage scanner findings, reduce your attack surface, and watch scans live.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Vulnerability Triage takes a SARIF file from your scanner and returns the valid findings in fix ord…</title>
-<link>https://x.com/ClaudeDevs/status/2127487262648860887</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127487262648860887</guid>
-<pubDate>Mon, 30 Nov 2026 19:37:44 +0000</pubDate>
-<description>Vulnerability Triage takes a SARIF file from your scanner and returns the valid findings in fix order.
-
-Attack surface analysis finds exposed code you may not need and can propose patches for you to test, and the live view shows each scan as it runs in your terminal.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Our new engineering blog shares how we migrated the Claude Messages API from Python to Rust. </title>
-<link>https://x.com/ClaudeDevs/status/2125628717263372512</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2125628717263372512</guid>
-<pubDate>Wed, 25 Nov 2026 16:32:33 +0000</pubDate>
-<description>Our new engineering blog shares how we migrated the Claude Messages API from Python to Rust. 
-
-We share how we used the existing Python service to verify the migration, with teams of agents tracking down and fixing differences between the two versions.
-
-https://x.com/AnthropicAI/status/2125627317263466739?a=cMWx_Moml5Tb3-Enk4A&amp;s=20</description>
-</item>
-<item>
-<title>@ClaudeDevs: A practical guide to shipping with Claude Code: how to hand off PR follow-up work to Claude Ship an…</title>
-<link>https://x.com/ClaudeDevs/status/2125365668463993091</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2125365668463993091</guid>
-<pubDate>Tue, 24 Nov 2026 23:07:17 +0000</pubDate>
-<description>A practical guide to shipping with Claude Code: how to hand off PR follow-up work to Claude Ship and stay in flow.
-
-https://claude.dev/blog/the-work-after-you-open-a-pr/</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can now install Claude artifacts as desktop apps on Mac and Windows.</title>
-<link>https://x.com/ClaudeDevs/status/2125315491522650299</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2125315491522650299</guid>
-<pubDate>Tue, 24 Nov 2026 19:47:54 +0000</pubDate>
-<description>You can now install Claude artifacts as desktop apps on Mac and Windows.
-
-Ask Claude to build an artifact, click "Install as app", and open it like any other app. It can use your connectors and, if you allow it, send notifications or add a menu bar item.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You don't have to package or sign the app, or set up an API key. Building the app and any calls it…</title>
-<link>https://x.com/ClaudeDevs/status/2125315493771059685</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2125315493771059685</guid>
-<pubDate>Tue, 24 Nov 2026 19:47:54 +0000</pubDate>
-<description>You don't have to package or sign the app, or set up an API key. Building the app and any calls it makes to Claude count toward your usage limits.
-
-It's in beta on all plans in Claude Desktop (on Enterprise, an owner needs to switch it on first).
-https://claude.com/resources/articles/install-as-app</description>
-</item>
-<item>
-<title>@ClaudeDevs: Today's launches build on recent updates that make MCP in Claude more token efficient, easier to au…</title>
-<link>https://x.com/ClaudeDevs/status/2125290412713676882</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2125290412713676882</guid>
-<pubDate>Tue, 24 Nov 2026 18:08:15 +0000</pubDate>
-<description>Today's launches build on recent updates that make MCP in Claude more token efficient, easier to authorize, and more interactive.
-
-Thanks to the community, Claude now has over 10,000 MCP connectors.
-
-Read more: https://claude.com/blog/skills-over-mcp-tasks-and-more</description>
-</item>
-<item>
-<title>@ClaudeDevs: With Tasks (GA), servers can run long operations or full agent loops while Claude keeps working and…</title>
-<link>https://x.com/ClaudeDevs/status/2125290306539253760</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2125290306539253760</guid>
-<pubDate>Tue, 24 Nov 2026 18:07:49 +0000</pubDate>
-<description>With Tasks (GA), servers can run long operations or full agent loops while Claude keeps working and picks up the result when it's ready.
-
-File Uploads is also rolling out soon. Claude will be able to send PDFs, spreadsheets, and images to a server without passing them through the context window.</description>
-</item>
-<item>
-<title>@ClaudeDevs: MCP turns two! What started as a protocol for connecting AI apps to tools and data is evolving to s…</title>
-<link>https://x.com/ClaudeDevs/status/2125289794871963935</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2125289794871963935</guid>
-<pubDate>Tue, 24 Nov 2026 18:05:47 +0000</pubDate>
-<description>MCP turns two! What started as a protocol for connecting AI apps to tools and data is evolving to standardize how agents communicate and orchestrate work.
-
-We’re bringing more of these agentic capabilities to Claude with Skills over MCP and Tasks.</description>
 </item>
 </channel></rss>

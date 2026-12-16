@@ -839,6 +839,12 @@
   "published": "2025-11-13T16:00:00.000Z",
   "title": "Disrupting an AI-orchestrated cyber espionage campaign"
  },
+ "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+  "description": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia\u2019s war against Ukraine, and how we responded.",
+  "first_seen": "2026-12-16T05:14:20.855475+00:00",
+  "published": "2026-12-15T00:00:00.000Z",
+  "title": "Disrupting a deceptive recruitment operation"
+ },
  "https://www.anthropic.com/news/distillation-defenses": {
   "description": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we\u2019ve reduced the rate of distillation by more than 90%.",
   "first_seen": "2026-10-20T17:26:10.527965+00:00",
@@ -1384,6 +1390,12 @@
   "first_seen": "2026-10-20T17:26:10.527965+00:00",
   "published": "",
   "title": "Policy"
+ },
+ "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+  "description": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+  "first_seen": "2026-12-16T05:14:20.855475+00:00",
+  "published": "2026-12-15T00:00:00.000Z",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies"
  },
  "https://www.anthropic.com/news/policy-recap-q4-2023": {
   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
