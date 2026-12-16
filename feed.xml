@@ -3,7 +3,14 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Tue, 15 Dec 2026 21:31:15 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Advancing the Model Hardware Standard with Arm</title>
+<link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</description>
+</item>
 <item>
 <title>@ClaudeDevs: This works in the latest Claude desktop app and on https://claude.ai/code in Chrome, Safari, Edge,…</title>
 <link>https://x.com/ClaudeDevs/status/2132951645374091364</link>
@@ -459,14 +466,5 @@ Your agents run with the IAM policies, audit logs, and infra you already use on 
 <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
 <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
 <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Auto-connect is our implementation of Enterprise-Managed Auth (EMA) in Claude. EMA is an official M…</title>
-<link>https://x.com/ClaudeDevs/status/2127839011448500694</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2127839011448500694</guid>
-<pubDate>Tue, 01 Dec 2026 18:55:28 +0000</pubDate>
-<description>Auto-connect is our implementation of Enterprise-Managed Auth (EMA) in Claude. EMA is an official MCP extension.
-
-Learn more: https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization</description>
 </item>
 </channel></rss>

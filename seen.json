@@ -1277,6 +1277,12 @@
   "published": "2024-11-25T15:50:00.000Z",
   "title": "Introducing the Model Context Protocol"
  },
+ "https://www.anthropic.com/news/model-hardware-standard-arm": {
+  "description": "We\u2019re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+  "first_seen": "2026-12-16T15:59:43.284832+00:00",
+  "published": "2026-12-16T00:00:00.000Z",
+  "title": "Advancing the Model Hardware Standard with Arm"
+ },
  "https://www.anthropic.com/news/model-hardware-standard-research-preview": {
   "description": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
   "first_seen": "2026-10-13T19:38:22.953414+00:00",
