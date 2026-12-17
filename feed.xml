@@ -2,8 +2,122 @@
 <rss version="2.0"><channel>
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
-<description>Posts from anthropic.com/news, built from the site's sitemap, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+<description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
+<lastBuildDate>Thu, 17 Dec 2026 21:36:11 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: As the models get better and sessions run much longer, the way we work with them in Claude Code cha…</title>
+<link>https://x.com/ClaudeDevs/status/2133677663692947473</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133677663692947473</guid>
+<pubDate>Thu, 17 Dec 2026 21:36:11 +0000</pubDate>
+<description>As the models get better and sessions run much longer, the way we work with them in Claude Code changes too.
+
+We've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back.
+
+https://claude.dev/blog/rethinking-claude-code-best-practices/</description>
+</item>
+<item>
+<title>@ClaudeDevs: Claude Code on desktop can now answer your messages while it's still working.</title>
+<link>https://x.com/ClaudeDevs/status/2133656801111679125</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133656801111679125</guid>
+<pubDate>Thu, 17 Dec 2026 20:13:17 +0000</pubDate>
+<description>Claude Code on desktop can now answer your messages while it's still working.
+
+Ask how it's going or add a request, and Claude replies quickly without interrupting the task.
+
+Rolling out now, make sure to update the app.</description>
+</item>
+<item>
+<title>@ClaudeDevs: The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, a…</title>
+<link>https://x.com/ClaudeDevs/status/2133640119160598638</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133640119160598638</guid>
+<pubDate>Thu, 17 Dec 2026 19:07:00 +0000</pubDate>
+<description>The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue that updates itself.
+
+We wrote up examples, and how we decide which artifacts to keep:
+
+https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</description>
+</item>
+<item>
+<title>@ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language.</title>
+<link>https://x.com/ClaudeDevs/status/2133294172589232285</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133294172589232285</guid>
+<pubDate>Wed, 16 Dec 2026 20:12:20 +0000</pubDate>
+<description>Our engineers who migrated the Messages API from Python to Rust barely knew the language.
+
+@arvin and @bharat discuss how the team gave Claude a goal, the logs, and telemetry to check its work.
+
+Watch the full conversation: https://www.youtube.com/watch?v=fTWF6Z_CdyA</description>
+</item>
+<item>
+<title>@ClaudeDevs: We also published this blog post detailing our approach to the Rust migration:</title>
+<link>https://x.com/ClaudeDevs/status/2133294174309073168</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133294174309073168</guid>
+<pubDate>Wed, 16 Dec 2026 20:12:20 +0000</pubDate>
+<description>We also published this blog post detailing our approach to the Rust migration:
+https://www.anthropic.com/research/migrating-api-to-rust</description>
+</item>
+<item>
+<title>@ClaudeDevs: The Anthropic Rust SDK is now in public beta 🦀</title>
+<link>https://x.com/ClaudeDevs/status/2133275978743087178</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133275978743087178</guid>
+<pubDate>Wed, 16 Dec 2026 19:00:02 +0000</pubDate>
+<description>The Anthropic Rust SDK is now in public beta 🦀
+
+ Use the full Messages API and Claude Managed Agents from Rust.
+
+ To install: `cargo add anthropic`</description>
+</item>
+<item>
+<title>@ClaudeDevs: Share your feedback with us on GitHub: https://github.com/anthropics/anthropic-sdk-rust</title>
+<link>https://x.com/ClaudeDevs/status/2133275979447750746</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133275979447750746</guid>
+<pubDate>Wed, 16 Dec 2026 19:00:02 +0000</pubDate>
+<description>Share your feedback with us on GitHub: https://github.com/anthropics/anthropic-sdk-rust
+
+Read more in the docs: https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust</description>
+</item>
+<item>
+<title>@ClaudeDevs: OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform…</title>
+<link>https://x.com/ClaudeDevs/status/2133260745257234890</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133260745257234890</guid>
+<pubDate>Wed, 16 Dec 2026 17:59:30 +0000</pubDate>
+<description>OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform on AWS and Claude Models on Google Cloud (Anthropic Managed).
+
+Send traces from the Messages API, Claude Managed Agents, and Claude Code to monitoring tools you already use and love.
+
+Docs: https://platform.claude.com/docs/en/manage-claude/opentelemetry</description>
+</item>
+<item>
+<title>@ClaudeDevs: New since beta:</title>
+<link>https://x.com/ClaudeDevs/status/2133260746968723818</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133260746968723818</guid>
+<pubDate>Wed, 16 Dec 2026 17:59:30 +0000</pubDate>
+<description>New since beta:
+- Trace tool use into your MCP servers
+- Track token usage and errors
+- See which requests in a batch failed
+- Connect to more tools, with 20+ setup guides now available
+
+Blog: https://claude.com/resources/articles/agent-observability-on-the-claude-platform</description>
+</item>
+<item>
+<title>@ClaudeDevs: Available today in beta for supported plugins on Free, Pro, Max, Ultra and Team plans.</title>
+<link>https://x.com/ClaudeDevs/status/2133242574492008643</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133242574492008643</guid>
+<pubDate>Wed, 16 Dec 2026 16:47:18 +0000</pubDate>
+<description>Available today in beta for supported plugins on Free, Pro, Max, Ultra and Team plans.
+
+To add support or learn more: https://claude.com/blog/connect-plugins-with-claude-account</description>
+</item>
+<item>
+<title>@ClaudeDevs: Plugins can now offer Claude as a sign up option.</title>
+<link>https://x.com/ClaudeDevs/status/2133242571098869865</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133242571098869865</guid>
+<pubDate>Wed, 16 Dec 2026 16:47:17 +0000</pubDate>
+<description>Plugins can now offer Claude as a sign up option.
+
+If you're building plugins, add support to turn more in-chat suggestions into new users.</description>
+</item>
 <item>
 <title>Advancing the Model Hardware Standard with Arm</title>
 <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
@@ -355,116 +469,5 @@ https://claude.com/blog/workload-authorization-grant</description>
 <description>You can now remap most keyboard shortcuts. Press Cmd+/ (Ctrl+/ on Windows) to see them all.
 
 The browser, terminal, and side chats can now shrink to a mini view in the corner, so you can keep an eye on them while you work.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You don't need a folder or repo to get started. Sessions without a folder now preview the pages, im…</title>
-<link>https://x.com/ClaudeDevs/status/2128934725549224160</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128934725549224160</guid>
-<pubDate>Fri, 04 Dec 2026 19:29:26 +0000</pubDate>
-<description>You don't need a folder or repo to get started. Sessions without a folder now preview the pages, images, and PDFs Claude makes, and cloud sessions can start without a repo.
-
-Last but not least, worktrees are about 35% faster to create on Windows. Update the app to try it all!</description>
-</item>
-<item>
-<title>@ClaudeDevs: We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new.</title>
-<link>https://x.com/ClaudeDevs/status/2128934718662172914</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128934718662172914</guid>
-<pubDate>Fri, 04 Dec 2026 19:29:25 +0000</pubDate>
-<description>We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new.
-
-First, Claude can now draft your CLAUDE.md for you, and you can edit it right in the app, along with memory and settings.json. On paid plans, for local folders.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Meet the winners of Built with Claude Japan 2026! Builders submitted 225 projects, from tools for s…</title>
-<link>https://x.com/ClaudeDevs/status/2128634866883604788</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128634866883604788</guid>
-<pubDate>Thu, 03 Dec 2026 23:37:55 +0000</pubDate>
-<description>Meet the winners of Built with Claude Japan 2026! Builders submitted 225 projects, from tools for small trucking companies to accessible gaming.
-
-ついに日本のハッカソンが終わりました！受賞者の皆さん、おめでとうございます！
-
-https://cerebralvalley.ai/e/built-with-claude-japan2026/hackathon/gallery #claudejapan2026</description>
-</item>
-<item>
-<title>@ClaudeDevs: 🥇 Backfull helps small trucking companies document long waits and empty trips. Claude can help draf…</title>
-<link>https://x.com/ClaudeDevs/status/2128634868456386958</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128634868456386958</guid>
-<pubDate>Thu, 03 Dec 2026 23:37:55 +0000</pubDate>
-<description>🥇 Backfull helps small trucking companies document long waits and empty trips. Claude can help draft the explanation for shippers. https://youtu.be/D59OlKkG7W8
-
-🥈 よみどころ maps permit rules across prefectures. Claude reads guides from all 47 and adds page citations. https://youtu.be/iyyidisgp8Y
-
-🥉 HIRAKU lets makers test a design in simulation before building it. Claude chooses the tests and revises the design. https://youtu.be/tAiQeuIec6g</description>
-</item>
-<item>
-<title>@ClaudeDevs: 🏅 TSUMUGI（紡ぎ） explains the history behind a place from a photo. Claude reads the sign and checks mu…</title>
-<link>https://x.com/ClaudeDevs/status/2128634870008328600</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128634870008328600</guid>
-<pubDate>Thu, 03 Dec 2026 23:37:55 +0000</pubDate>
-<description>🏅 TSUMUGI（紡ぎ） explains the history behind a place from a photo. Claude reads the sign and checks multiple sources. https://youtu.be/ftTCR_WoUME
-
-🏅 外付けの目 helps blind players enjoy visual novels on their own. Claude reads on-screen text and describes scenes. https://www.youtube.com/watch?v=CgywcWsxEbE
-
-🏅 継ぐ records jewelry artisans' know-how. Claude turns their advice into design rules for them to approve. https://youtu.be/vPZL_vgXlNs</description>
-</item>
-<item>
-<title>@ClaudeDevs: The provider also manages:</title>
-<link>https://x.com/ClaudeDevs/status/2128621165103186256</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128621165103186256</guid>
-<pubDate>Thu, 03 Dec 2026 22:43:28 +0000</pubDate>
-<description>The provider also manages:
-
-Claude Managed Agents
-- Environments and vaults
-- Skills and memory stores
-- Deployments
-
-Admin API
-- Service accounts and Workload Identity Federation
-- Customer-managed encryption keys
-
-Docs: https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform</description>
-</item>
-<item>
-<title>@ClaudeDevs: The Anthropic Terraform provider is now in public beta.</title>
-<link>https://x.com/ClaudeDevs/status/2128621163396088106</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128621163396088106</guid>
-<pubDate>Thu, 03 Dec 2026 22:43:27 +0000</pubDate>
-<description>The Anthropic Terraform provider is now in public beta.
-
-Define Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.
-
-Set `anthropics/anthropic` as a provider to try it.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Claude Managed Agents is also available on Claude Platform on AWS, which Anthropic operates.</title>
-<link>https://x.com/ClaudeDevs/status/2128168045449548261</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128168045449548261</guid>
-<pubDate>Wed, 02 Dec 2026 16:42:56 +0000</pubDate>
-<description>Claude Managed Agents is also available on Claude Platform on AWS, which Anthropic operates.
-Docs: https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock#claude-managed-agents</description>
-</item>
-<item>
-<title>@ClaudeDevs: On Bedrock, AWS operates the service. If you run built-in tools on AgentCore Runtime, each session…</title>
-<link>https://x.com/ClaudeDevs/status/2128168042542862449</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128168042542862449</guid>
-<pubDate>Wed, 02 Dec 2026 16:42:55 +0000</pubDate>
-<description>On Bedrock, AWS operates the service. If you run built-in tools on AgentCore Runtime, each session gets its own container. Agents reach MCP tools through AgentCore Gateway with IAM roles you define.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can now build with Claude Managed Agents on Amazon Bedrock, in public preview.</title>
-<link>https://x.com/ClaudeDevs/status/2128168040353407364</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128168040353407364</guid>
-<pubDate>Wed, 02 Dec 2026 16:42:54 +0000</pubDate>
-<description>You can now build with Claude Managed Agents on Amazon Bedrock, in public preview.
-
-Your agents run with the IAM policies, audit logs, and infra you already use on AWS. Built-in tools like bash and file editing run in your own AWS account.</description>
-</item>
-<item>
-<title>Joint statement on transition to post-quantum cryptography</title>
-<link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
 </item>
 </channel></rss>

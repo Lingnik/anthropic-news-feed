@@ -1,8 +1,8 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 5,
-   "max_id": "2132951645374091364"
+   "failures": 0,
+   "max_id": "2133677663692947473"
   }
  },
  "items": {
@@ -607,6 +607,83 @@
    "first_seen": "2026-12-16T05:14:19.591342+00:00",
    "published": "2026-12-15T21:31:15+00:00",
    "title": "@ClaudeDevs: This works in the latest Claude desktop app and on https://claude.ai/code in Chrome, Safari, Edge,…"
+  },
+  "https://x.com/ClaudeDevs/status/2133242571098869865": {
+   "account": "ClaudeDevs",
+   "description": "Plugins can now offer Claude as a sign up option.\n\nIf you're building plugins, add support to turn more in-chat suggestions into new users.",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-16T16:47:17+00:00",
+   "title": "@ClaudeDevs: Plugins can now offer Claude as a sign up option."
+  },
+  "https://x.com/ClaudeDevs/status/2133242574492008643": {
+   "account": "ClaudeDevs",
+   "description": "Available today in beta for supported plugins on Free, Pro, Max, Ultra and Team plans.\n\nTo add support or learn more: https://claude.com/blog/connect-plugins-with-claude-account",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-16T16:47:18+00:00",
+   "title": "@ClaudeDevs: Available today in beta for supported plugins on Free, Pro, Max, Ultra and Team plans."
+  },
+  "https://x.com/ClaudeDevs/status/2133260745257234890": {
+   "account": "ClaudeDevs",
+   "description": "OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform on AWS and Claude Models on Google Cloud (Anthropic Managed).\n\nSend traces from the Messages API, Claude Managed Agents, and Claude Code to monitoring tools you already use and love.\n\nDocs: https://platform.claude.com/docs/en/manage-claude/opentelemetry",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-16T17:59:30+00:00",
+   "title": "@ClaudeDevs: OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform…"
+  },
+  "https://x.com/ClaudeDevs/status/2133260746968723818": {
+   "account": "ClaudeDevs",
+   "description": "New since beta:\n- Trace tool use into your MCP servers\n- Track token usage and errors\n- See which requests in a batch failed\n- Connect to more tools, with 20+ setup guides now available\n\nBlog: https://claude.com/resources/articles/agent-observability-on-the-claude-platform",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-16T17:59:30+00:00",
+   "title": "@ClaudeDevs: New since beta:"
+  },
+  "https://x.com/ClaudeDevs/status/2133275978743087178": {
+   "account": "ClaudeDevs",
+   "description": "The Anthropic Rust SDK is now in public beta 🦀\n\n Use the full Messages API and Claude Managed Agents from Rust.\n\n To install: `cargo add anthropic`",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-16T19:00:02+00:00",
+   "title": "@ClaudeDevs: The Anthropic Rust SDK is now in public beta 🦀"
+  },
+  "https://x.com/ClaudeDevs/status/2133275979447750746": {
+   "account": "ClaudeDevs",
+   "description": "Share your feedback with us on GitHub: https://github.com/anthropics/anthropic-sdk-rust\n\nRead more in the docs: https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-16T19:00:02+00:00",
+   "title": "@ClaudeDevs: Share your feedback with us on GitHub: https://github.com/anthropics/anthropic-sdk-rust"
+  },
+  "https://x.com/ClaudeDevs/status/2133294172589232285": {
+   "account": "ClaudeDevs",
+   "description": "Our engineers who migrated the Messages API from Python to Rust barely knew the language.\n\n@arvin and @bharat discuss how the team gave Claude a goal, the logs, and telemetry to check its work.\n\nWatch the full conversation: https://www.youtube.com/watch?v=fTWF6Z_CdyA",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-16T20:12:20+00:00",
+   "title": "@ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language."
+  },
+  "https://x.com/ClaudeDevs/status/2133294174309073168": {
+   "account": "ClaudeDevs",
+   "description": "We also published this blog post detailing our approach to the Rust migration:\nhttps://www.anthropic.com/research/migrating-api-to-rust",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-16T20:12:20+00:00",
+   "title": "@ClaudeDevs: We also published this blog post detailing our approach to the Rust migration:"
+  },
+  "https://x.com/ClaudeDevs/status/2133640119160598638": {
+   "account": "ClaudeDevs",
+   "description": "The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue that updates itself.\n\nWe wrote up examples, and how we decide which artifacts to keep:\n\nhttps://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-17T19:07:00+00:00",
+   "title": "@ClaudeDevs: The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, a…"
+  },
+  "https://x.com/ClaudeDevs/status/2133656801111679125": {
+   "account": "ClaudeDevs",
+   "description": "Claude Code on desktop can now answer your messages while it's still working.\n\nAsk how it's going or add a request, and Claude replies quickly without interrupting the task.\n\nRolling out now, make sure to update the app.",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-17T20:13:17+00:00",
+   "title": "@ClaudeDevs: Claude Code on desktop can now answer your messages while it's still working."
+  },
+  "https://x.com/ClaudeDevs/status/2133677663692947473": {
+   "account": "ClaudeDevs",
+   "description": "As the models get better and sessions run much longer, the way we work with them in Claude Code changes too.\n\nWe've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back.\n\nhttps://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "first_seen": "2026-12-17T23:47:21.594087+00:00",
+   "published": "2026-12-17T21:36:11+00:00",
+   "title": "@ClaudeDevs: As the models get better and sessions run much longer, the way we work with them in Claude Code cha…"
   }
  }
 }

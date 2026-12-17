@@ -1,4 +1,416 @@
 {
+ "https://alignment.anthropic.com/2024/anthropic-fellows-program/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2024/how-to-alignment-faking/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2024/rogue-eval/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2024/safety-cases/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/activation-oracles/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/alignment-faking-mitigations/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/alignment-faking-revisited/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/auditing-mo-replication/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/automated-auditing/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/automated-researchers-sandbag/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/believe-it-or-not/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/bloom-auto-evals/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/bumpers/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/cheap-monitors/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/distill-paraphrases/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/honesty-elicitation/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/inoculation-prompting/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/introducing-safeguards-research-team/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/inverse-scaling/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/openai-findings/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/petri/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/pretraining-data-filtering/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/recommended-directions/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/reward-hacking-ooc/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/sabotage-risk-report/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/strengthening-red-teams/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/stress-testing-model-specs/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/subliminal-learning/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/subtle-reasoning/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/summarization-for-monitoring/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/unsupervised-elicitation/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2025/wont-vs-cant/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/abstractive-red-teaming/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/ai-organizations/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/anthropic-residency/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/auditbench/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/auditing-overt-saboteur/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/automated-alignment-agent/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/automated-alignment-researchers/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/automated-em-search/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/automated-w2s-researcher/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/backdooring-classifiers/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/challenges-hopes/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/chive/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/coding-audit-realism/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/conceptual-reasoning-index/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/diffuse-ai-control/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/graft/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/hhh-robots/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/homeopathic-learning/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/hot-mess-of-ai/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/introspection-adapters/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/lie-detectors/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/modular-pretraining/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/msm/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/neuron-basis-applications/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/neuron-basis-theory/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/petri-v2/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/pretraining-misalignment/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/psm/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/red-teaming-auto-mode/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/reward-seeker/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/sleight-bench/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/taste/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/teaching-claude-why/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/training-alignment-auditors/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/welfare-regard/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://alignment.anthropic.com/2026/worse-together/": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/about-anthropic-interviewer": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/ai-for-science-program-rules": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/beneficial-deployments": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/candidate-ai-guidance": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/careers": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/claude-corps": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/claude-fable-and-mythos-5-1": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/claude-haiku-5-5": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/claude-opus-5-5": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/claude-sonnet-5-5": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/company": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/conjectures": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/constitution": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/coordinated-vulnerability-disclosure": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/economic-futures": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/economic-index": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/engineering": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/events": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/features/81k-interviews": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/features/claude-on-mars": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/features/ebola-response": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/features/making-of-claude-code": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/features/project-deal": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/glasswing": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/guest-investigator-program": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/institute/econ-scenarios": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/institute/measuring-pace-of-ai-development": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/institute/recursive-self-improvement": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/institute/scaling-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/legal": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/national-security-and-public-sector-advisory-council": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
  "https://www.anthropic.com/news/100k-context-windows": {
   "description": "Claude's context window expands from 9K to 100K tokens, roughly 75,000 words, letting it process hundreds of pages in under a minute.",
   "first_seen": "2026-10-13T19:38:22.953414+00:00",
@@ -1798,5 +2210,1021 @@
   "first_seen": "2026-10-13T19:38:22.953414+00:00",
   "published": "2023-05-16T14:00:00.000Z",
   "title": "Zoom partnership and investment in Anthropic"
+ },
+ "https://www.anthropic.com/path-to-hope": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/physical-ai/carnegie-mellon-university": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/physical-ai/genentech": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/physical-ai/hhmi-janelia": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/physical-ai/quera-computing": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/physical-ai/tetsuwan-scientific": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/physical-ai/university-of-washington": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/podcast/the-latest-from-our-biology-team": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/podcast/welcome-to-anthropic": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/podcast/what-could-ai-help-us-discover": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/policy": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/policy-on-the-ai-exponential": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/2026-midterms": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/81k-economics": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/AI-assistance-coding-skills": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/AI-resistant-technical-evaluations": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/Claude-accelerates-protein-design": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/accelerating-scientific-research": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/advanced-tool-use": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/agentic-misalignment": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/agents-in-biology": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/agents-judgment-calls": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/ai-expectations-gap": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/alignment-assessment-ukaisi": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/alignment-faking": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/anthropic-interviewer": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/anthropic-public-record": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/april-23-postmortem": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/assistant-axis": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/attack-navigator": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/attack-surface-reduction": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/auditing-hidden-objectives": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/automated-alignment-researchers": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/biorisk": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/bloom": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/building-ai-cyber-defenders": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/building-c-compiler": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/building-effective-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/building-strong-safety-evaluations": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/circuits-updates-april-2024": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/circuits-updates-august-2024": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/circuits-updates-july-2024": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/circuits-updates-june-2024": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/circuits-updates-may-2023": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/circuits-updates-sept-2024": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-4-cyber": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-black-hole-physics": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-character": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-code-auto-mode": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-code-best-practices": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-code-expertise": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-code-sandboxing": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-electronics-design": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-personal-guidance": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-plays-robotics": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-shaped-science": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-think-tool": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/claude-values-models-languages": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/clio": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/code-execution-with-mcp": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/coding-agents-social-sciences": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/components-of-agent-memory": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/confidential-inference-trusted-vms": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/constitutional-classifiers": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/contextual-retrieval": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/critical-infrastructure-defense": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/crosscoder-model-diffing": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/cyber-competitions": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/cyber-toolkits": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/cyber-toolkits-update": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/decomposing-language-models-into-understandable-components": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/demystifying-evals-for-ai-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/designing-efficient-quantum-circuits": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/desktop-extensions": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/diff-tool": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/discovering-cryptographic-weaknesses": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/discovering-vulnerabilities-with-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/disempowerment-patterns": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/distributed-representations-composition-superposition": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/donating-open-source-petri": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/early-progress-drug-development": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/ecdsa-curve-origins": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/economic-index-december-2026-report": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/economic-index-geography": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/economic-index-june-2026-report": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/economic-index-march-2026-report": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/economic-index-primitives": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/economic-index-survey-announcement": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/economic-policy-responses": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/emergent-misalignment-reward-hacking": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/emotion-concepts-function": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/employment-at-anthropic": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/enabling-independent-research": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/end-subset-conversations": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/engineering-challenges-interpretability": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/estimating-productivity-gains": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/eval-awareness-browsecomp": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/evaluating-ai-systems": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/evaluating-feature-steering": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/expectations-for-the-future": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/exploit": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/exploit-evals": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/exploring-model-welfare": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/features-as-classifiers": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/finding-logic-bugs": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/forecasting-rare-behaviors": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/formal-verification": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/formalizing-fermats-last-theorem": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/global-workspace": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/golden-gate-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/harness-design-long-running-apps": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/honeytokens": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/how-australia-uses-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/how-canada-uses-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/how-researchers-use-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/how-we-contain-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/impact-software-development": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/in-context-learning-and-induction-heads": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/india-brief-economic-index": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/influence-functions": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/infrastructure-noise": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/interpretability-dreams": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/introducing-anthropic-science": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/introspection": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/investigating-unintended-model-actions": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/investigating-vault-particles-with-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/labor-market-impacts": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/language-models-mostly-know-what-they-know": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/long-running-claude": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/making-claude-a-chemist": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/managed-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/many-shot-jailbreaking": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/mapping-mind-language-model": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/measuring-agent-autonomy": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/measuring-model-persuasiveness": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/migrating-api-to-rust": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/multi-agent-governance": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/multi-agent-research-system": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/multiagent-systems": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/mythos-preview": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/n-days": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/natural-language-autoencoders": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/next-generation-constitutional-classifiers": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/nuclear-safeguards-for-ai": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/off-switch-dual-use": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/open-source-circuit-tracing": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/persona-selection-model": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/persona-vectors": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/petri-open-source-auditing": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/political-even-handedness": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/probes-catch-sleeper-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/project-fetch-phase-two": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/project-fetch-robot-dog": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/project-pilot": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/project-swap": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/project-vend-1": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/project-vend-2": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/prompt-injection-defenses": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/property-based-testing": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/provable-inference": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/reasoning-models-dont-say-think": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/redesigning-source-control": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/reward-tampering": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/riemann-zeta": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/sabotage-evaluations": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/self-replicating-ai": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/server-firmware-vulnerability": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/shade-arena-sabotage-monitoring": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/small-samples-poison": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/smart-contracts": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/social-science-rct": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/softmax-linear-units": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/statistical-approach-to-model-evals": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/superposition-memorization-and-double-descent": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/swe-bench-sonnet": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/teaching-claude-why": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/the-anthropic-economic-index": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/the-missing-map-of-the-sky": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/toy-models-of-superposition": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/tracing-thoughts-language-model": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/transformer-circuits": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/trustworthy-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/values-wild": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/vibe-physics": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/wellbeing-ai-use": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/what-work-can-robots-do": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/working-papers/2026-01": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/working-papers/2026-02": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/working-papers/2026-03": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/working-papers/2026-04": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/working-with-ai": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/writing-tools-for-agents": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/yes-claude-can-do-nine-loops": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/your-thoughts-on-ai": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/zero-days": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/responsible-disclosure-policy": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/responsible-scaling-policy": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/science": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/startup-program-official-terms": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/system-cards": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/threat-intelligence": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/threat-intelligence-report-september-2026": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/transparency": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/vc-partner-program-official-terms": {
+  "backfill": true,
+  "first_seen": "2026-12-17T23:47:22.494570+00:00"
  }
 }
