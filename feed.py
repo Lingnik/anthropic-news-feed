@@ -1,14 +1,4 @@
-"""Build an RSS feed of anthropic.com/news from the site's sitemap.
-
-Posts on X that x_feed.py keeps in x_seen.json are merged into the same feed.
-
-anthropic.com publishes no feed. The sitemap lists every /news/ post, so a
-post is new when its URL first appears there. Each new post's page is read
-once for its title, description and publish time; seen.json keeps them.
-feed.xml carries the newest MAX_ITEMS posts by publish time.
-
-Run: python3 feed.py   (stdlib only; writes seen.json and feed.xml here)
-"""
+"""Owns the build of feed.xml: anthropic.com posts from its sitemap and Alignment Science blog posts, merged with X posts."""
 import email.utils
 import html
 import json
@@ -21,7 +11,12 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 SITEMAP = "https://www.anthropic.com/sitemap.xml"
-NEWS = "https://www.anthropic.com/news/"
+SITE = "https://www.anthropic.com/"
+NEWS = SITE + "news/"
+SECTIONS = ("news/", "research/", "features/", "institute/", "podcast/", "physical-ai/")
+SKIP = ("research/team/",)
+TOP_LEVEL = "(top level)"
+ALIGNMENT = "https://alignment.anthropic.com/"
 HERE = Path(__file__).resolve().parent
 SEEN = HERE / "seen.json"
 X_SEEN = HERE / "x_seen.json"
@@ -38,9 +33,36 @@ def get(url: str) -> str:
         return r.read().decode("utf-8", "replace")
 
 
-def news_urls(sitemap: str) -> list[str]:
-    locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", sitemap)
-    return sorted({u for u in locs if u.startswith(NEWS) and len(u) > len(NEWS)})
+def post_urls(sitemap: str) -> list[str]:
+    out = set()
+    for url in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", sitemap):
+        path = url[len(SITE):].strip("/") if url.startswith(SITE) else ""
+        if not path or path + "/" in SECTIONS or path.startswith(SKIP):
+            continue
+        if "/" not in path or path.startswith(SECTIONS):
+            out.add(url)
+    return sorted(out)
+
+
+def alignment_urls(home: str) -> list[str]:
+    links = re.findall(r'href="(20\d\d/[a-z0-9-]+/)(?:index\.html)?"', home)
+    return sorted({ALIGNMENT + link for link in links})
+
+
+def source(url: str) -> str:
+    if not url.startswith(SITE):
+        return url.split("/", 3)[2]
+    path = url[len(SITE):].strip("/")
+    return path.split("/")[0] + "/" if "/" in path else TOP_LEVEL
+
+
+def backfill(seen: dict, urls: list[str], now: float) -> int:
+    known = {source(u) for u in seen}
+    old = [u for u in urls if u not in seen and source(u) not in known]
+    stamp = datetime.fromtimestamp(now, timezone.utc).isoformat()
+    for url in old:
+        seen[url] = {"backfill": True, "first_seen": stamp}
+    return len(old)
 
 
 def meta(page: str, key: str) -> str:
@@ -75,14 +97,15 @@ def when(info: dict) -> datetime:
 
 
 def render(seen: dict, now: float) -> str:
-    items = sorted(seen.items(), key=lambda kv: when(kv[1]), reverse=True)[:MAX_ITEMS]
+    posts = [kv for kv in seen.items() if not kv[1].get("backfill")]
+    items = sorted(posts, key=lambda kv: when(kv[1]), reverse=True)[:MAX_ITEMS]
     newest = when(items[0][1]) if items else datetime.fromtimestamp(now, timezone.utc)
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0"><channel>',
            "<title>Anthropic News</title>",
            f"<link>{NEWS}</link>",
-           "<description>Posts from anthropic.com/news, built from the site's sitemap, "
-           "and from the X accounts in x-accounts.txt. Unofficial.</description>",
+           "<description>Posts from anthropic.com (news, research, launches and features) and the "
+           "Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>",
            f"<lastBuildDate>{email.utils.format_datetime(newest)}</lastBuildDate>"]
     for url, info in items:
         out += ["<item>",
@@ -111,11 +134,17 @@ def update(seen: dict, urls: list[str], fetch, now: float) -> int:
 def main() -> int:
     now = time.time()
     seen = json.loads(SEEN.read_text()) if SEEN.exists() else {}
-    new = update(seen, news_urls(get(SITEMAP)), get, now)
+    urls = post_urls(get(SITEMAP))
+    try:
+        urls += alignment_urls(get(ALIGNMENT))
+    except OSError as e:
+        print(f"skip {ALIGNMENT}: {e}", file=sys.stderr)
+    kept = backfill(seen, urls, now)
+    new = update(seen, urls, get, now)
     SEEN.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     x_items = json.loads(X_SEEN.read_text()).get("items", {}) if X_SEEN.exists() else {}
     FEED.write_text(render({**seen, **x_items}, now))
-    print(f"{new} new, {len(seen)} known")
+    print(f"{new} new, {kept} kept as seen from a new source, {len(seen)} known")
     return 0
 
 
