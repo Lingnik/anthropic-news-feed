@@ -1,14 +1,4 @@
-"""Build an RSS feed of anthropic.com/news from the site's sitemap.
-
-Posts on X that x_feed.py keeps in x_seen.json are merged into the same feed.
-
-anthropic.com publishes no feed. The sitemap lists every /news/ post, so a
-post is new when its URL first appears there. Each new post's page is read
-once for its title, description and publish time; seen.json keeps them.
-feed.xml carries the newest MAX_ITEMS posts by publish time.
-
-Run: python3 feed.py   (stdlib only; writes seen.json and feed.xml here)
-"""
+"""Owns the build of feed.xml from anthropic.com's sitemap, merged with the X posts that x_feed.py keeps."""
 import email.utils
 import html
 import json

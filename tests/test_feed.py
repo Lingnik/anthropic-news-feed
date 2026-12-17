@@ -4,7 +4,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-import feed  # noqa: E402
+import feed
 
 SITEMAP = """<urlset>
 <url><loc>https://www.anthropic.com/news/old-post</loc><lastmod>2026-10-09</lastmod></url>
