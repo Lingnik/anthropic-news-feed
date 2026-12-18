@@ -3,7 +3,38 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Thu, 17 Dec 2026 21:36:11 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 19:26:24 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: Self-hosted Claude Managed Agents lets you run autonomous agents in your own cloud or on-prem:</title>
+<link>https://x.com/ClaudeDevs/status/2134007389573517371</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134007389573517371</guid>
+<pubDate>Fri, 18 Dec 2026 19:26:24 +0000</pubDate>
+<description>Self-hosted Claude Managed Agents lets you run autonomous agents in your own cloud or on-prem:
+
+- Session history stays on your infra
+- Tools run in your sandboxes
+- Model calls go to the Claude API or your cloud provider
+
+Watch the Agents Forum talks: https://www.youtube.com/playlist?list=PLG2nl3g6Nmxw</description>
+</item>
+<item>
+<title>@ClaudeDevs: The keynote covers how to build agents that own a job end to end, like the one that fixes our broke…</title>
+<link>https://x.com/ClaudeDevs/status/2134007390915776638</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134007390915776638</guid>
+<pubDate>Fri, 18 Dec 2026 19:26:24 +0000</pubDate>
+<description>The keynote covers how to build agents that own a job end to end, like the one that fixes our broken builds.
+
+You can watch the live security deep dive demo showing how to control what your agents can access.</description>
+</item>
+<item>
+<title>@ClaudeDevs: Self-hosted Managed Agents is in private beta for eligible orgs. Reach out to your Anthropic accoun…</title>
+<link>https://x.com/ClaudeDevs/status/2134007392220352717</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134007392220352717</guid>
+<pubDate>Fri, 18 Dec 2026 19:26:24 +0000</pubDate>
+<description>Self-hosted Managed Agents is in private beta for eligible orgs. Reach out to your Anthropic account team to request access.
+
+Docs: https://platform.claude.com/docs/en/managed-agents/self-hosted</description>
+</item>
 <item>
 <title>@ClaudeDevs: As the models get better and sessions run much longer, the way we work with them in Claude Code cha…</title>
 <link>https://x.com/ClaudeDevs/status/2133677663692947473</link>
@@ -440,32 +471,5 @@ https://claude.dev/blog/unhobbling-agent-harnesses/</description>
 <description>WAG gives each agent its own short-lived credential instead of a shared API key or service account. 
 
 Systems can see exactly which agent is calling, trace its actions, and grant only the access it needs.</description>
-</item>
-<item>
-<title>@ClaudeDevs: WAG is built on OAuth. Any agent platform, MCP server, API or identity provider can adopt it.</title>
-<link>https://x.com/ClaudeDevs/status/2130359354142474590</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130359354142474590</guid>
-<pubDate>Tue, 08 Dec 2026 17:50:24 +0000</pubDate>
-<description>WAG is built on OAuth. Any agent platform, MCP server, API or identity provider can adopt it.
-
-Learn more: https://claude.com/blog/workload-authorization-grant</description>
-</item>
-<item>
-<title>@ClaudeDevs: Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.</title>
-<link>https://x.com/ClaudeDevs/status/2130359349377986909</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130359349377986909</guid>
-<pubDate>Tue, 08 Dec 2026 17:50:23 +0000</pubDate>
-<description>Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.
-
-WAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity. 
-
-https://claude.com/blog/workload-authorization-grant</description>
-</item>
-<item>
-<title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
-<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
 </item>
 </channel></rss>

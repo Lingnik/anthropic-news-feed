@@ -2,7 +2,7 @@
  "accounts": {
   "ClaudeDevs": {
    "failures": 0,
-   "max_id": "2133677663692947473"
+   "max_id": "2134007392220352717"
   }
  },
  "items": {
@@ -684,6 +684,27 @@
    "first_seen": "2026-12-17T23:47:21.594087+00:00",
    "published": "2026-12-17T21:36:11+00:00",
    "title": "@ClaudeDevs: As the models get better and sessions run much longer, the way we work with them in Claude Code cha…"
+  },
+  "https://x.com/ClaudeDevs/status/2134007389573517371": {
+   "account": "ClaudeDevs",
+   "description": "Self-hosted Claude Managed Agents lets you run autonomous agents in your own cloud or on-prem:\n\n- Session history stays on your infra\n- Tools run in your sandboxes\n- Model calls go to the Claude API or your cloud provider\n\nWatch the Agents Forum talks: https://www.youtube.com/playlist?list=PLG2nl3g6Nmxw",
+   "first_seen": "2026-12-18T19:47:39.765390+00:00",
+   "published": "2026-12-18T19:26:24+00:00",
+   "title": "@ClaudeDevs: Self-hosted Claude Managed Agents lets you run autonomous agents in your own cloud or on-prem:"
+  },
+  "https://x.com/ClaudeDevs/status/2134007390915776638": {
+   "account": "ClaudeDevs",
+   "description": "The keynote covers how to build agents that own a job end to end, like the one that fixes our broken builds.\n\nYou can watch the live security deep dive demo showing how to control what your agents can access.",
+   "first_seen": "2026-12-18T19:47:39.765390+00:00",
+   "published": "2026-12-18T19:26:24+00:00",
+   "title": "@ClaudeDevs: The keynote covers how to build agents that own a job end to end, like the one that fixes our broke…"
+  },
+  "https://x.com/ClaudeDevs/status/2134007392220352717": {
+   "account": "ClaudeDevs",
+   "description": "Self-hosted Managed Agents is in private beta for eligible orgs. Reach out to your Anthropic account team to request access.\n\nDocs: https://platform.claude.com/docs/en/managed-agents/self-hosted",
+   "first_seen": "2026-12-18T19:47:39.765390+00:00",
+   "published": "2026-12-18T19:26:24+00:00",
+   "title": "@ClaudeDevs: Self-hosted Managed Agents is in private beta for eligible orgs. Reach out to your Anthropic accoun…"
   }
  }
 }
