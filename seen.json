@@ -3177,6 +3177,12 @@
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"
  },
+ "https://www.anthropic.com/research/working-papers/2026-05": {
+  "description": "A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.",
+  "first_seen": "2026-12-18T20:17:40.968397+00:00",
+  "published": "2026-12-16T00:00:00.000Z",
+  "title": "AI for Scientific Discovery: How Researchers Use Claude"
+ },
  "https://www.anthropic.com/research/working-with-ai": {
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"

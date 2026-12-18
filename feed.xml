@@ -164,6 +164,13 @@ If you're building plugins, add support to turn more in-chat suggestions into ne
 <description>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</description>
 </item>
 <item>
+<title>AI for Scientific Discovery: How Researchers Use Claude</title>
+<link>https://www.anthropic.com/research/working-papers/2026-05</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/working-papers/2026-05</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>A study of 207,000 Claude research sessions and a survey of 528 scientists shows how AI use varies by field and task, and where it could speed up discovery.</description>
+</item>
+<item>
 <title>@ClaudeDevs: This works in the latest Claude desktop app and on https://claude.ai/code in Chrome, Safari, Edge,…</title>
 <link>https://x.com/ClaudeDevs/status/2132951645374091364</link>
 <guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132951645374091364</guid>
@@ -462,14 +469,5 @@ You can already keep credentials in vaults and pause an agent. Now Claude can re
 <description>Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.
 
 https://claude.dev/blog/unhobbling-agent-harnesses/</description>
-</item>
-<item>
-<title>@ClaudeDevs: WAG gives each agent its own short-lived credential instead of a shared API key or service account. </title>
-<link>https://x.com/ClaudeDevs/status/2130359352934773075</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130359352934773075</guid>
-<pubDate>Tue, 08 Dec 2026 17:50:24 +0000</pubDate>
-<description>WAG gives each agent its own short-lived credential instead of a shared API key or service account. 
-
-Systems can see exactly which agent is calling, trace its actions, and grant only the access it needs.</description>
 </item>
 </channel></rss>
