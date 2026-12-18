@@ -1,18 +1,11 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 2,
-   "max_id": "2134024463645888513"
+   "failures": 0,
+   "max_id": "2134051927558324657"
   }
  },
  "items": {
-  "https://x.com/ClaudeDevs/status/2120962482584101217": {
-   "account": "ClaudeDevs",
-   "description": "Watch the full conversation:\nhttps://youtu.be/p2xvJAbF-i4",
-   "first_seen": "2026-11-12T19:49:47.089957+00:00",
-   "published": "2026-11-12T19:30:36+00:00",
-   "title": "@ClaudeDevs: Watch the full conversation:"
-  },
   "https://x.com/ClaudeDevs/status/2121375309287301360": {
    "account": "ClaudeDevs",
    "description": "We've made some big updates to Projects in Claude Code!\n\nIn a project, Claude coordinates your tasks across parallel threads. The coordinator is now much more proactive. It answers your questions in the project chat and gives you updates on the status of your ongoing threads.",
@@ -705,6 +698,13 @@
    "first_seen": "2026-12-18T21:47:36.763696+00:00",
    "published": "2026-12-18T20:34:15+00:00",
    "title": "@ClaudeDevs: Notifications now tell you which thread they’re from and what it’s asking."
+  },
+  "https://x.com/ClaudeDevs/status/2134051927558324657": {
+   "account": "ClaudeDevs",
+   "description": "If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to have Claude review its own changes and fix what it finds before you take a look.\n\nHere’s how Amy, an engineer at @DecagonAI, does this with a skill that runs for up to three rounds:",
+   "first_seen": "2026-12-18T22:47:53.171521+00:00",
+   "published": "2026-12-18T22:23:22+00:00",
+   "title": "@ClaudeDevs: If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to hav…"
   }
  }
 }

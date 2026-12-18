@@ -3,7 +3,16 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Fri, 18 Dec 2026 20:34:15 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:23:22 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to hav…</title>
+<link>https://x.com/ClaudeDevs/status/2134051927558324657</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134051927558324657</guid>
+<pubDate>Fri, 18 Dec 2026 22:23:22 +0000</pubDate>
+<description>If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to have Claude review its own changes and fix what it finds before you take a look.
+
+Here’s how Amy, an engineer at @DecagonAI, does this with a skill that runs for up to three rounds:</description>
+</item>
 <item>
 <title>@ClaudeDevs: Notifications now tell you which thread they’re from and what it’s asking.</title>
 <link>https://x.com/ClaudeDevs/status/2134024463645888513</link>
@@ -462,14 +471,5 @@ Claude can now keep working instead of waiting for tools to finish. Use async to
 Add the wait tool, answer a long-running tool call with `status: "running"`, and send the real result for the same call later. You can send a message to steer Claude while the call runs.
 
 Docs: https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools</description>
-</item>
-<item>
-<title>@ClaudeDevs: When risk detection flags a session, it shows you what the agent did, the evidence, and a recommend…</title>
-<link>https://x.com/ClaudeDevs/status/2130723895657512983</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130723895657512983</guid>
-<pubDate>Wed, 09 Dec 2026 17:58:58 +0000</pubDate>
-<description>When risk detection flags a session, it shows you what the agent did, the evidence, and a recommended fix.
-
-For high-risk sessions, it can email you and pause agents automatically, if enabled. Pausing interrupts sessions and refuses new work until you resume the agents.</description>
 </item>
 </channel></rss>
