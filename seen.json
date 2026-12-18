@@ -2955,6 +2955,12 @@
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"
  },
+ "https://www.anthropic.com/research/progress-on-flashprove": {
+  "description": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+  "first_seen": "2026-12-18T16:37:41.711348+00:00",
+  "published": "2026-12-17T00:00:00.000Z",
+  "title": "Progress on FlashProve: New features and improved efficiency"
+ },
  "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs": {
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"

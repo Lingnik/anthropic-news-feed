@@ -38,6 +38,13 @@ We wrote up examples, and how we decide which artifacts to keep:
 https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</description>
 </item>
 <item>
+<title>Progress on FlashProve: New features and improved efficiency</title>
+<link>https://www.anthropic.com/research/progress-on-flashprove</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/progress-on-flashprove</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<description>FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.</description>
+</item>
+<item>
 <title>@ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language.</title>
 <link>https://x.com/ClaudeDevs/status/2133294172589232285</link>
 <guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133294172589232285</guid>
@@ -460,14 +467,5 @@ https://claude.com/blog/workload-authorization-grant</description>
 <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
 <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can now remap most keyboard shortcuts. Press Cmd+/ (Ctrl+/ on Windows) to see them all.</title>
-<link>https://x.com/ClaudeDevs/status/2128934723670233490</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2128934723670233490</guid>
-<pubDate>Fri, 04 Dec 2026 19:29:26 +0000</pubDate>
-<description>You can now remap most keyboard shortcuts. Press Cmd+/ (Ctrl+/ on Windows) to see them all.
-
-The browser, terminal, and side chats can now shrink to a mini view in the corner, so you can keep an eye on them while you work.</description>
 </item>
 </channel></rss>
