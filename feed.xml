@@ -3,7 +3,36 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Fri, 18 Dec 2026 19:26:24 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:34:15 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: Notifications now tell you which thread they’re from and what it’s asking.</title>
+<link>https://x.com/ClaudeDevs/status/2134024463645888513</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134024463645888513</guid>
+<pubDate>Fri, 18 Dec 2026 20:34:15 +0000</pubDate>
+<description>Notifications now tell you which thread they’re from and what it’s asking.
+
+You can also get around with keyboard shortcuts and open a project from your iPhone home screen.
+
+Please keep sending us your ideas about how Projects can work even better for you!</description>
+</item>
+<item>
+<title>@ClaudeDevs: Projects now have 5x the storage on Max, Ultra, Team, and Enterprise, up from 10 GB to 50 GB each.</title>
+<link>https://x.com/ClaudeDevs/status/2134024462140101030</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134024462140101030</guid>
+<pubDate>Fri, 18 Dec 2026 20:34:14 +0000</pubDate>
+<description>Projects now have 5x the storage on Max, Ultra, Team, and Enterprise, up from 10 GB to 50 GB each.
+
+We’ve also made threads running on your computer more reliable.</description>
+</item>
+<item>
+<title>@ClaudeDevs: We’ve been shipping lots of updates to Claude Code Projects over the past few weeks!</title>
+<link>https://x.com/ClaudeDevs/status/2134024457635373324</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134024457635373324</guid>
+<pubDate>Fri, 18 Dec 2026 20:34:13 +0000</pubDate>
+<description>We’ve been shipping lots of updates to Claude Code Projects over the past few weeks!
+
+Here are some of our favorites:</description>
+</item>
 <item>
 <title>@ClaudeDevs: Self-hosted Claude Managed Agents lets you run autonomous agents in your own cloud or on-prem:</title>
 <link>https://x.com/ClaudeDevs/status/2134007389573517371</link>
@@ -442,32 +471,5 @@ Docs: https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools<
 <description>When risk detection flags a session, it shows you what the agent did, the evidence, and a recommended fix.
 
 For high-risk sessions, it can email you and pause agents automatically, if enabled. Pausing interrupts sessions and refuses new work until you resume the agents.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Risk detection is only available in self-hosted Claude Managed Agents, which is in private beta for…</title>
-<link>https://x.com/ClaudeDevs/status/2130723897767272814</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130723897767272814</guid>
-<pubDate>Wed, 09 Dec 2026 17:58:58 +0000</pubDate>
-<description>Risk detection is only available in self-hosted Claude Managed Agents, which is in private beta for eligible orgs. You can request access through your Anthropic account team.
-
-Docs: https://platform.claude.com/docs/en/managed-agents/self-hosted/risk-detection</description>
-</item>
-<item>
-<title>@ClaudeDevs: We're expanding agent governance in self-hosted Claude Managed Agents with risk detection.</title>
-<link>https://x.com/ClaudeDevs/status/2130723893526552608</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130723893526552608</guid>
-<pubDate>Wed, 09 Dec 2026 17:58:57 +0000</pubDate>
-<description>We're expanding agent governance in self-hosted Claude Managed Agents with risk detection.
-
-You can already keep credentials in vaults and pause an agent. Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or sending data outside your company.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We…</title>
-<link>https://x.com/ClaudeDevs/status/2130377920824877172</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130377920824877172</guid>
-<pubDate>Tue, 08 Dec 2026 19:04:11 +0000</pubDate>
-<description>Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.
-
-https://claude.dev/blog/unhobbling-agent-harnesses/</description>
 </item>
 </channel></rss>
