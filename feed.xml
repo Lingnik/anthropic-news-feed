@@ -74,6 +74,13 @@ You can watch the live security deep dive demo showing how to control what your 
 Docs: https://platform.claude.com/docs/en/managed-agents/self-hosted</description>
 </item>
 <item>
+<title>Expanding our safeguards on AI research</title>
+<link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</description>
+</item>
+<item>
 <title>@ClaudeDevs: As the models get better and sessions run much longer, the way we work with them in Claude Code cha…</title>
 <link>https://x.com/ClaudeDevs/status/2133677663692947473</link>
 <guid isPermaLink="true">https://x.com/ClaudeDevs/status/2133677663692947473</guid>
@@ -460,16 +467,5 @@ Docs: https://platform.claude.com/docs/en/managed-agents/async-tools</descriptio
 <description>We're launching async tools on the Messages API and Claude Managed Agents.
 
 Claude can now keep working instead of waiting for tools to finish. Use async tools for work that takes minutes, like test suites, data ingestion jobs, and complex searches.</description>
-</item>
-<item>
-<title>@ClaudeDevs: On the Messages API, custom tools you define can run async.</title>
-<link>https://x.com/ClaudeDevs/status/2130763924232679832</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130763924232679832</guid>
-<pubDate>Wed, 09 Dec 2026 20:38:01 +0000</pubDate>
-<description>On the Messages API, custom tools you define can run async.
-
-Add the wait tool, answer a long-running tool call with `status: "running"`, and send the real result for the same call later. You can send a message to steer Claude while the call runs.
-
-Docs: https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools</description>
 </item>
 </channel></rss>
