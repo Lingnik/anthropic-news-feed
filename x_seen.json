@@ -1,25 +1,11 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 1,
-   "max_id": "2135106428486791660"
+   "failures": 0,
+   "max_id": "2135116572239057194"
   }
  },
  "items": {
-  "https://x.com/ClaudeDevs/status/2121375312965751211": {
-   "account": "ClaudeDevs",
-   "description": "You can also set a reminder on any thread, or just ask Claude to remind you.\n\nThe thread moves out of your way until then. When it's time, it moves back and Claude brings it up in the project chat.",
-   "first_seen": "2026-11-13T23:19:50.193449+00:00",
-   "published": "2026-11-13T22:51:02+00:00",
-   "title": "@ClaudeDevs: You can also set a reminder on any thread, or just ask Claude to remind you."
-  },
-  "https://x.com/ClaudeDevs/status/2121375314899296595": {
-   "account": "ClaudeDevs",
-   "description": "You can now share an individual thread as a read-only link with anyone who's signed in to Claude. \n\nOpen the thread's menu and pick Share! Threads that had access to your computer can't be shared.",
-   "first_seen": "2026-11-13T23:19:50.193449+00:00",
-   "published": "2026-11-13T22:51:02+00:00",
-   "title": "@ClaudeDevs: You can now share an individual thread as a read-only link with anyone who's signed in to Claude. "
-  },
   "https://x.com/ClaudeDevs/status/2121375316618936407": {
    "account": "ClaudeDevs",
    "description": "Artifacts are easier to find again too.\n\nThe threads panel now has a row at the top with the ones you recently opened, updated, or pinned. Each thread also shows thumbnails of its own artifacts, which you can turn off in the view settings.",
@@ -705,6 +691,20 @@
    "first_seen": "2026-12-21T20:18:12.583006+00:00",
    "published": "2026-12-21T20:13:35+00:00",
    "title": "@ClaudeDevs: Claude 3D Builds is now in beta on Pro, Max, and Ultra. It works great with Opus 5.6 and Sonnet 5.6…"
+  },
+  "https://x.com/ClaudeDevs/status/2135116570699657491": {
+   "account": "ClaudeDevs",
+   "description": "You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.\n\nWe wrote a guide that runs the same prompts on Opus 5.5 and 5.6 side by side, with what we learned about getting the most out of it.\n\nhttps://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+   "first_seen": "2026-12-21T21:47:49.453877+00:00",
+   "published": "2026-12-21T20:53:53+00:00",
+   "title": "@ClaudeDevs: You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work."
+  },
+  "https://x.com/ClaudeDevs/status/2135116572239057194": {
+   "account": "ClaudeDevs",
+   "description": "We also updated \"/doctor prompt-audit\" in the latest version of Claude Code! Run it on Opus 5.6 or Sonnet 5.6 to find instructions in your CLAUDE.md and skills that the new models don't need anymore.\n\nIf you're building on the API, you can run:\n\n• /claude-api migrate to update your code for the new models\n• /claude-api prompt-audit to find outdated instructions in your prompts\n• /claude-api harness-audit to find workarounds your agent doesn't need anymore",
+   "first_seen": "2026-12-21T21:47:49.453877+00:00",
+   "published": "2026-12-21T20:53:54+00:00",
+   "title": "@ClaudeDevs: We also updated \"/doctor prompt-audit\" in the latest version of Claude Code! Run it on Opus 5.6 or…"
   }
  }
 }
