@@ -1,25 +1,11 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 1,
-   "max_id": "2134051927558324657"
+   "failures": 0,
+   "max_id": "2135106428486791660"
   }
  },
  "items": {
-  "https://x.com/ClaudeDevs/status/2121375309287301360": {
-   "account": "ClaudeDevs",
-   "description": "We've made some big updates to Projects in Claude Code!\n\nIn a project, Claude coordinates your tasks across parallel threads. The coordinator is now much more proactive. It answers your questions in the project chat and gives you updates on the status of your ongoing threads.",
-   "first_seen": "2026-11-13T23:19:50.193449+00:00",
-   "published": "2026-11-13T22:51:01+00:00",
-   "title": "@ClaudeDevs: We've made some big updates to Projects in Claude Code!"
-  },
-  "https://x.com/ClaudeDevs/status/2121375311183163778": {
-   "account": "ClaudeDevs",
-   "description": "/btw and /fork work in projects now too.\n\nIf something else comes up while you're working, /btw gives it its own thread so your current one stays on topic.\n\nAnd if you want to try a different approach, /fork starts a new thread from the one you're in.",
-   "first_seen": "2026-11-13T23:19:50.193449+00:00",
-   "published": "2026-11-13T22:51:02+00:00",
-   "title": "@ClaudeDevs: /btw and /fork work in projects now too."
-  },
   "https://x.com/ClaudeDevs/status/2121375312965751211": {
    "account": "ClaudeDevs",
    "description": "You can also set a reminder on any thread, or just ask Claude to remind you.\n\nThe thread moves out of your way until then. When it's time, it moves back and Claude brings it up in the project chat.",
@@ -705,6 +691,20 @@
    "first_seen": "2026-12-18T22:47:53.171521+00:00",
    "published": "2026-12-18T22:23:22+00:00",
    "title": "@ClaudeDevs: If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to hav…"
+  },
+  "https://x.com/ClaudeDevs/status/2135099285721289000": {
+   "account": "ClaudeDevs",
+   "description": "Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\n\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\n\nTerms apply https://support.claude.com/en/articles/19096155",
+   "first_seen": "2026-12-21T20:18:12.583006+00:00",
+   "published": "2026-12-21T19:45:12+00:00",
+   "title": "@ClaudeDevs: Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️"
+  },
+  "https://x.com/ClaudeDevs/status/2135106428486791660": {
+   "account": "ClaudeDevs",
+   "description": "Claude 3D Builds is now in beta on Pro, Max, and Ultra. It works great with Opus 5.6 and Sonnet 5.6, thanks to their improved spatial skills.",
+   "first_seen": "2026-12-21T20:18:12.583006+00:00",
+   "published": "2026-12-21T20:13:35+00:00",
+   "title": "@ClaudeDevs: Claude 3D Builds is now in beta on Pro, Max, and Ultra. It works great with Opus 5.6 and Sonnet 5.6…"
   }
  }
 }
