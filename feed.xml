@@ -3,7 +3,14 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 19:53:06 +0000</lastBuildDate>
+<item>
+<title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+<pubDate>Mon, 21 Dec 2026 19:53:06 +0000</pubDate>
+<description>More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.</description>
+</item>
 <item>
 <title>Updating Claude’s constitution</title>
 <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
@@ -450,16 +457,5 @@ Today we're launching auto mode support for custom tools. Your app gets the resu
 <guid isPermaLink="true">https://www.anthropic.com/news/risk-report-updates</guid>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
-</item>
-<item>
-<title>@ClaudeDevs: From June to October we merged 7x as many changes across Claude Code and our apps, while our revert…</title>
-<link>https://x.com/ClaudeDevs/status/2130803209757458886</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130803209757458886</guid>
-<pubDate>Wed, 09 Dec 2026 23:14:08 +0000</pubDate>
-<description>From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds.
-
-We wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.
-
-https://claude.dev/blog/our-prs-doubled-every-45-days/</description>
 </item>
 </channel></rss>
