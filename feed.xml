@@ -3,7 +3,21 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Fri, 18 Dec 2026 22:23:22 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Updating Claude’s constitution</title>
+<link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
+</item>
+<item>
+<title>Sharing our current approach to aligning Claude</title>
+<link>https://www.anthropic.com/research/aligning-claude</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
+</item>
 <item>
 <title>@ClaudeDevs: If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to hav…</title>
 <link>https://x.com/ClaudeDevs/status/2134051927558324657</link>
@@ -447,25 +461,5 @@ Today we're launching auto mode support for custom tools. Your app gets the resu
 We wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.
 
 https://claude.dev/blog/our-prs-doubled-every-45-days/</description>
-</item>
-<item>
-<title>@ClaudeDevs: Async tools are in public beta for Claude Managed Agents.</title>
-<link>https://x.com/ClaudeDevs/status/2130763926438822031</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130763926438822031</guid>
-<pubDate>Wed, 09 Dec 2026 20:38:02 +0000</pubDate>
-<description>Async tools are in public beta for Claude Managed Agents.
-
-Enable `async_tools` when you create a session, and the agent can respond to your messages while built-in, MCP, and custom tools run.
-
-Docs: https://platform.claude.com/docs/en/managed-agents/async-tools</description>
-</item>
-<item>
-<title>@ClaudeDevs: We're launching async tools on the Messages API and Claude Managed Agents.</title>
-<link>https://x.com/ClaudeDevs/status/2130763921577726006</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2130763921577726006</guid>
-<pubDate>Wed, 09 Dec 2026 20:38:01 +0000</pubDate>
-<description>We're launching async tools on the Messages API and Claude Managed Agents.
-
-Claude can now keep working instead of waiting for tools to finish. Use async tools for work that takes minutes, like test suites, data ingestion jobs, and complex searches.</description>
 </item>
 </channel></rss>
