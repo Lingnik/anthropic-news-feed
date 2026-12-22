@@ -1,53 +1,11 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 1,
-   "max_id": "2135133028045173113"
+   "failures": 0,
+   "max_id": "2135465625787195509"
   }
  },
  "items": {
-  "https://x.com/ClaudeDevs/status/2121375319227842597": {
-   "account": "ClaudeDevs",
-   "description": "Project settings and local folder access are simpler now too. It's all on web and desktop, and the latest mobile app has the new design.\n\nProjects is in public beta on Pro and Max. If you don’t have it yet, you can join the waitlist!\n\nhttps://claude.com/form/projects",
-   "first_seen": "2026-11-13T23:19:50.193449+00:00",
-   "published": "2026-11-13T22:51:04+00:00",
-   "title": "@ClaudeDevs: Project settings and local folder access are simpler now too. It's all on web and desktop, and the…"
-  },
-  "https://x.com/ClaudeDevs/status/2121392666244186327": {
-   "account": "ClaudeDevs",
-   "description": "You can now build custom themes for Claude Code on desktop with mods! Change the colors, add an animated background, and make it your own.\n\nJust tell Claude how you want it to look, or get started quickly with the theme-examples plugin. We'd love to see what you make!",
-   "first_seen": "2026-11-14T01:19:38.149771+00:00",
-   "published": "2026-11-13T23:59:59+00:00",
-   "title": "@ClaudeDevs: You can now build custom themes for Claude Code on desktop with mods! Change the colors, add an ani…"
-  },
-  "https://x.com/ClaudeDevs/status/2121392667666125167": {
-   "account": "ClaudeDevs",
-   "description": "Update to the latest version of the desktop app to try it. Themes work in local sessions in the desktop app today, support for cloud sessions is coming soon.\n\nIf you'd like to write one yourself, check out the docs:\n\nhttps://code.claude.com/docs/en/plugins/mods/interface#put-a-backdrop-behind-the-conversation",
-   "first_seen": "2026-11-14T01:19:38.149771+00:00",
-   "published": "2026-11-14T00:00:00+00:00",
-   "title": "@ClaudeDevs: Update to the latest version of the desktop app to try it. Themes work in local sessions in the des…"
-  },
-  "https://x.com/ClaudeDevs/status/2122439098740674839": {
-   "account": "ClaudeDevs",
-   "description": "Claude Code on desktop now supports iPhone Duo in the iOS simulator (public beta).\n\nYou can run your app on Duo next to your conversation and Claude can fold and unfold the device to test each layout.",
-   "first_seen": "2026-11-16T21:20:33.466493+00:00",
-   "published": "2026-11-16T21:18:08+00:00",
-   "title": "@ClaudeDevs: Claude Code on desktop now supports iPhone Duo in the iOS simulator (public beta)."
-  },
-  "https://x.com/ClaudeDevs/status/2122439102981390562": {
-   "account": "ClaudeDevs",
-   "description": "Available today in Claude Code on desktop (macOS, Xcode 27.1 or later).\n\nhttps://code.claude.com/docs/en/desktop-ios-simulator#test-your-app-on-an-iphone-duo",
-   "first_seen": "2026-11-16T21:20:33.466493+00:00",
-   "published": "2026-11-16T21:18:09+00:00",
-   "title": "@ClaudeDevs: Available today in Claude Code on desktop (macOS, Xcode 27.1 or later)."
-  },
-  "https://x.com/ClaudeDevs/status/2122439104419790958": {
-   "account": "ClaudeDevs",
-   "description": "Working in a terminal? The Xcode plugin is now in the official Claude Code plugin marketplace.\n\nClaude can use it to build, run, and test your app, render SwiftUI previews, and search developer docs.\n\n/plugin install xcode@claude-plugins-official",
-   "first_seen": "2026-11-16T21:20:33.466493+00:00",
-   "published": "2026-11-16T21:18:10+00:00",
-   "title": "@ClaudeDevs: Working in a terminal? The Xcode plugin is now in the official Claude Code plugin marketplace."
-  },
   "https://x.com/ClaudeDevs/status/2122457608963395586": {
    "account": "ClaudeDevs",
    "description": "Claude writes better code when it can verify its work. Checks that used to be expensive, like tests, benchmarks, and end-to-end runs, are now cheap.\n\nHere’s how the Claude Code team thinks about verification:\nhttps://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
@@ -705,6 +663,48 @@
    "first_seen": "2026-12-21T22:32:46.419392+00:00",
    "published": "2026-12-21T21:59:17+00:00",
    "title": "@ClaudeDevs: If you're building on the API with Opus 5.6 or Sonnet 5.6, thinking summaries now arrive when each…"
+  },
+  "https://x.com/ClaudeDevs/status/2135437432845750523": {
+   "account": "ClaudeDevs",
+   "description": "Two months ago we launched OSS Scanner—free security scans and suggested patches for critical open source projects. \n\nMaintainers of nearly 600 projects have since patched over 21,000 issues, including more than 4,000 we rated high or critical.\n\nHere’s what we’ve learned: http://anthropic.com/research/oss-scanner-dec-2026",
+   "first_seen": "2026-12-22T20:47:58.052939+00:00",
+   "published": "2026-12-22T18:08:53+00:00",
+   "title": "@ClaudeDevs: Two months ago we launched OSS Scanner—free security scans and suggested patches for critical open…"
+  },
+  "https://x.com/ClaudeDevs/status/2135437434242613342": {
+   "account": "ClaudeDevs",
+   "description": "Based on maintainers' feedback, we’ve also made some improvements to OSS Scanner. Maintainers can now get findings as private GitHub Security Advisories, set a minimum severity for reports, and customize how their reports and patches are written.",
+   "first_seen": "2026-12-22T20:47:58.052939+00:00",
+   "published": "2026-12-22T18:08:53+00:00",
+   "title": "@ClaudeDevs: Based on maintainers' feedback, we’ve also made some improvements to OSS Scanner. Maintainers can n…"
+  },
+  "https://x.com/ClaudeDevs/status/2135437435559678000": {
+   "account": "ClaudeDevs",
+   "description": "Thank you to all the maintainers who have engaged, reviewed, and patched vulnerabilities over the last two months. \n\nIf you maintain a critical open source project, you can sign up for free here: https://red.anthropic.com/oss-scanner",
+   "first_seen": "2026-12-22T20:47:58.052939+00:00",
+   "published": "2026-12-22T18:08:53+00:00",
+   "title": "@ClaudeDevs: Thank you to all the maintainers who have engaged, reviewed, and patched vulnerabilities over the l…"
+  },
+  "https://x.com/ClaudeDevs/status/2135465622318596371": {
+   "account": "ClaudeDevs",
+   "description": "On the Messages API, Claude can now keep working on problems that are too big for one response.\n\nWith resumable messages, when a response pauses because it hit its output or time limit, Claude can pick up where it stopped.",
+   "first_seen": "2026-12-22T20:47:58.052939+00:00",
+   "published": "2026-12-22T20:00:54+00:00",
+   "title": "@ClaudeDevs: On the Messages API, Claude can now keep working on problems that are too big for one response."
+  },
+  "https://x.com/ClaudeDevs/status/2135465623669162198": {
+   "account": "ClaudeDevs",
+   "description": "Use it for your hardest problems, like deep research and analysis, where output may not fit in one response.\n\nEach resume is a new request, so your prompt and the earlier output are billed as input.",
+   "first_seen": "2026-12-22T20:47:58.052939+00:00",
+   "published": "2026-12-22T20:00:54+00:00",
+   "title": "@ClaudeDevs: Use it for your hardest problems, like deep research and analysis, where output may not fit in one…"
+  },
+  "https://x.com/ClaudeDevs/status/2135465625787195509": {
+   "account": "ClaudeDevs",
+   "description": "To get started, turn on resumable messages in your request, then send back the token from each paused response until the turn ends. Our latest SDKs can do this for you.\n\nIt’s in public beta on the Messages API. Docs: https://platform.claude.com/docs/en/build-with-claude/resumption",
+   "first_seen": "2026-12-22T20:47:58.052939+00:00",
+   "published": "2026-12-22T20:00:54+00:00",
+   "title": "@ClaudeDevs: To get started, turn on resumable messages in your request, then send back the token from each paus…"
   }
  }
 }

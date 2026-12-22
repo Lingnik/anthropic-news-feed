@@ -3,7 +3,75 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Mon, 21 Dec 2026 21:59:17 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:00:54 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: On the Messages API, Claude can now keep working on problems that are too big for one response.</title>
+<link>https://x.com/ClaudeDevs/status/2135465622318596371</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135465622318596371</guid>
+<pubDate>Tue, 22 Dec 2026 20:00:54 +0000</pubDate>
+<description>On the Messages API, Claude can now keep working on problems that are too big for one response.
+
+With resumable messages, when a response pauses because it hit its output or time limit, Claude can pick up where it stopped.</description>
+</item>
+<item>
+<title>@ClaudeDevs: Use it for your hardest problems, like deep research and analysis, where output may not fit in one…</title>
+<link>https://x.com/ClaudeDevs/status/2135465623669162198</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135465623669162198</guid>
+<pubDate>Tue, 22 Dec 2026 20:00:54 +0000</pubDate>
+<description>Use it for your hardest problems, like deep research and analysis, where output may not fit in one response.
+
+Each resume is a new request, so your prompt and the earlier output are billed as input.</description>
+</item>
+<item>
+<title>@ClaudeDevs: To get started, turn on resumable messages in your request, then send back the token from each paus…</title>
+<link>https://x.com/ClaudeDevs/status/2135465625787195509</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135465625787195509</guid>
+<pubDate>Tue, 22 Dec 2026 20:00:54 +0000</pubDate>
+<description>To get started, turn on resumable messages in your request, then send back the token from each paused response until the turn ends. Our latest SDKs can do this for you.
+
+It’s in public beta on the Messages API. Docs: https://platform.claude.com/docs/en/build-with-claude/resumption</description>
+</item>
+<item>
+<title>@ClaudeDevs: Two months ago we launched OSS Scanner—free security scans and suggested patches for critical open…</title>
+<link>https://x.com/ClaudeDevs/status/2135437432845750523</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135437432845750523</guid>
+<pubDate>Tue, 22 Dec 2026 18:08:53 +0000</pubDate>
+<description>Two months ago we launched OSS Scanner—free security scans and suggested patches for critical open source projects. 
+
+Maintainers of nearly 600 projects have since patched over 21,000 issues, including more than 4,000 we rated high or critical.
+
+Here’s what we’ve learned: http://anthropic.com/research/oss-scanner-dec-2026</description>
+</item>
+<item>
+<title>@ClaudeDevs: Based on maintainers' feedback, we’ve also made some improvements to OSS Scanner. Maintainers can n…</title>
+<link>https://x.com/ClaudeDevs/status/2135437434242613342</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135437434242613342</guid>
+<pubDate>Tue, 22 Dec 2026 18:08:53 +0000</pubDate>
+<description>Based on maintainers' feedback, we’ve also made some improvements to OSS Scanner. Maintainers can now get findings as private GitHub Security Advisories, set a minimum severity for reports, and customize how their reports and patches are written.</description>
+</item>
+<item>
+<title>@ClaudeDevs: Thank you to all the maintainers who have engaged, reviewed, and patched vulnerabilities over the l…</title>
+<link>https://x.com/ClaudeDevs/status/2135437435559678000</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135437435559678000</guid>
+<pubDate>Tue, 22 Dec 2026 18:08:53 +0000</pubDate>
+<description>Thank you to all the maintainers who have engaged, reviewed, and patched vulnerabilities over the last two months. 
+
+If you maintain a critical open source project, you can sign up for free here: https://red.anthropic.com/oss-scanner</description>
+</item>
+<item>
+<title>OSS Scanner: Early results and updates</title>
+<link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/oss-scanner-dec-2026</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.</description>
+</item>
+<item>
+<title>Will Claude discover dark matter? No, but it can help (a lot)</title>
+<link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.</description>
+</item>
 <item>
 <title>@ClaudeDevs: If you're building on the API with Opus 5.6 or Sonnet 5.6, thinking summaries now arrive when each…</title>
 <link>https://x.com/ClaudeDevs/status/2135133028045173113</link>
@@ -394,69 +462,5 @@ In public beta with a Claude subscription. Evals count toward your usage: https:
 <description>We're making it easier to build your own code review evals.
 
 /eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed.</description>
-</item>
-<item>
-<title>Disrupting a deceptive recruitment operation</title>
-<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</description>
-</item>
-<item>
-<title>Policy principles for embedding independent evaluators in frontier AI companies</title>
-<link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, peo…</title>
-<link>https://x.com/ClaudeDevs/status/2132616929240309832</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132616929240309832</guid>
-<pubDate>Mon, 14 Dec 2026 23:21:12 +0000</pubDate>
-<description>Three weeks before launch, Claude Docs was a proof of concept on a single node. Six days after, people had created over 4.6M docs.
-
-Claude spent two weeks hammering our staging environment and fixing what broke.
-
-How we built it, and how to run your own: https://claude.dev/blog/chaos-loop-claude-docs-launch/</description>
-</item>
-<item>
-<title>@ClaudeDevs: Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.</title>
-<link>https://x.com/ClaudeDevs/status/2132513194094846332</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132513194094846332</guid>
-<pubDate>Mon, 14 Dec 2026 16:29:00 +0000</pubDate>
-<description>Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.
-
-Claude writes the summary before your context fills up, so it's usually ready when you need it. This can use slightly more of your plan, and you can turn it off in /config.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can still see the usual wait if one very large turn fills up the context.</title>
-<link>https://x.com/ClaudeDevs/status/2132513196275884514</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132513196275884514</guid>
-<pubDate>Mon, 14 Dec 2026 16:29:00 +0000</pubDate>
-<description>You can still see the usual wait if one very large turn fills up the context.
-
-It's on by default for Pro, Max, Ultra and Team in the terminal and desktop app, but not in cloud sessions yet. On desktop, set precomputeCompactionEnabled to false in settings.json to turn it off.</description>
-</item>
-<item>
-<title>@ClaudeDevs: We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, wh…</title>
-<link>https://x.com/ClaudeDevs/status/2131425761982861679</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131425761982861679</guid>
-<pubDate>Fri, 11 Dec 2026 16:27:56 +0000</pubDate>
-<description>We've also separated the uptime numbers into the Claude API, https://claude.ai, and Claude Code, which you can see at https://status.claude.com. The data behind the page goes back up to 12 months and is public at https://assets.claude.ai/statuspage/availability.json</description>
-</item>
-<item>
-<title>@ClaudeDevs: We're rolling out a new way of sharing the data on the Claude status page. It's now based on the sh…</title>
-<link>https://x.com/ClaudeDevs/status/2131425756920304017</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131425756920304017</guid>
-<pubDate>Fri, 11 Dec 2026 16:27:55 +0000</pubDate>
-<description>We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on https://status.claude.com/</description>
-</item>
-<item>
-<title>@ClaudeDevs: We now take buckets of five minutes, and in them we divide the number of successful requests by the…</title>
-<link>https://x.com/ClaudeDevs/status/2131425760670064870</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131425760670064870</guid>
-<pubDate>Fri, 11 Dec 2026 16:27:55 +0000</pubDate>
-<description>We now take buckets of five minutes, and in them we divide the number of successful requests by the total. We then average the buckets. Server errors count as failures, including capacity errors (HTTP 529), whereas we leave out client errors (HTTP 4xx) from the total.</description>
 </item>
 </channel></rss>

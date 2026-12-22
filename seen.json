@@ -2963,6 +2963,12 @@
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"
  },
+ "https://www.anthropic.com/research/oss-scanner-dec-2026": {
+  "description": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+  "first_seen": "2026-12-22T20:47:58.603443+00:00",
+  "published": "2026-12-22T00:00:00.000Z",
+  "title": "OSS Scanner: Early results and updates"
+ },
  "https://www.anthropic.com/research/persona-selection-model": {
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"
@@ -3196,6 +3202,12 @@
  "https://www.anthropic.com/research/what-work-can-robots-do": {
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/will-claude-discover-dark-matter": {
+  "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+  "first_seen": "2026-12-22T20:47:58.603443+00:00",
+  "published": "2026-12-22T00:00:00.000Z",
+  "title": "Will Claude discover dark matter? No, but it can help (a lot)"
  },
  "https://www.anthropic.com/research/working-papers/2026-01": {
   "backfill": true,
