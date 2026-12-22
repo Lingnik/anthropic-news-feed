@@ -1,25 +1,11 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 2,
-   "max_id": "2135465625787195509"
+   "failures": 0,
+   "max_id": "2135482570972250416"
   }
  },
  "items": {
-  "https://x.com/ClaudeDevs/status/2122457608963395586": {
-   "account": "ClaudeDevs",
-   "description": "Claude writes better code when it can verify its work. Checks that used to be expensive, like tests, benchmarks, and end-to-end runs, are now cheap.\n\nHere’s how the Claude Code team thinks about verification:\nhttps://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
-   "first_seen": "2026-11-16T22:49:48.506093+00:00",
-   "published": "2026-11-16T22:31:41+00:00",
-   "title": "@ClaudeDevs: Claude writes better code when it can verify its work. Checks that used to be expensive, like tests…"
-  },
-  "https://x.com/ClaudeDevs/status/2122751844455956760": {
-   "account": "ClaudeDevs",
-   "description": "Linked billing is now in beta on the Claude Platform.\n\nNow users of tools like Factory, Linear, and Ramp can pay for Claude API usage through their Claude Platform organization, without sharing an API key.",
-   "first_seen": "2026-11-17T18:22:59.854377+00:00",
-   "published": "2026-11-17T18:00:53+00:00",
-   "title": "@ClaudeDevs: Linked billing is now in beta on the Claude Platform."
-  },
   "https://x.com/ClaudeDevs/status/2122751848964841675": {
    "account": "ClaudeDevs",
    "description": "Platforms can offer Claude without building their own metering or invoicing. They decide who pays on each request and can understand usage by customer.\n\nCustomers can draw down an existing Anthropic commitment or pay as they go, and see spend by platform.",
@@ -705,6 +691,20 @@
    "first_seen": "2026-12-22T20:47:58.052939+00:00",
    "published": "2026-12-22T20:00:54+00:00",
    "title": "@ClaudeDevs: To get started, turn on resumable messages in your request, then send back the token from each paus…"
+  },
+  "https://x.com/ClaudeDevs/status/2135482569533657371": {
+   "account": "ClaudeDevs",
+   "description": "You can now use your camera and microphone in artifacts! \n\nBuild apps that follow your movement, respond to your voice, react to music, and more.\n\nEach artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise).",
+   "first_seen": "2026-12-22T21:47:46.699602+00:00",
+   "published": "2026-12-22T21:08:14+00:00",
+   "title": "@ClaudeDevs: You can now use your camera and microphone in artifacts! "
+  },
+  "https://x.com/ClaudeDevs/status/2135482570972250416": {
+   "account": "ClaudeDevs",
+   "description": ".@maxleiter built this snowboarding game with Claude Opus 5.6, using code and 3D software. You don’t need 5.6 to use the camera or mic in your own artifacts.",
+   "first_seen": "2026-12-22T21:47:46.699602+00:00",
+   "published": "2026-12-22T21:08:14+00:00",
+   "title": "@ClaudeDevs: .@maxleiter built this snowboarding game with Claude Opus 5.6, using code and 3D software. You don’…"
   }
  }
 }

@@ -3,7 +3,25 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Tue, 22 Dec 2026 20:00:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:08:14 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: You can now use your camera and microphone in artifacts! </title>
+<link>https://x.com/ClaudeDevs/status/2135482569533657371</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135482569533657371</guid>
+<pubDate>Tue, 22 Dec 2026 21:08:14 +0000</pubDate>
+<description>You can now use your camera and microphone in artifacts! 
+
+Build apps that follow your movement, respond to your voice, react to music, and more.
+
+Each artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise).</description>
+</item>
+<item>
+<title>@ClaudeDevs: .@maxleiter built this snowboarding game with Claude Opus 5.6, using code and 3D software. You don’…</title>
+<link>https://x.com/ClaudeDevs/status/2135482570972250416</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135482570972250416</guid>
+<pubDate>Tue, 22 Dec 2026 21:08:14 +0000</pubDate>
+<description>.@maxleiter built this snowboarding game with Claude Opus 5.6, using code and 3D software. You don’t need 5.6 to use the camera or mic in your own artifacts.</description>
+</item>
 <item>
 <title>@ClaudeDevs: On the Messages API, Claude can now keep working on problems that are too big for one response.</title>
 <link>https://x.com/ClaudeDevs/status/2135465622318596371</link>
@@ -442,25 +460,5 @@ Read the article: https://claude.dev/blog/automating-eval-design-and-hillclimbin
 <description>Use it to test /code-review on your own code before you roll it out to your team.
 
 If the review misses a bug, add a rule to REVIEW.md and run the eval again to see if the rule helped.</description>
-</item>
-<item>
-<title>@ClaudeDevs: To start, run /eval-builder in your repo. Claude finds PRs that introduced a bug you later fixed an…</title>
-<link>https://x.com/ClaudeDevs/status/2132635383141949778</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132635383141949778</guid>
-<pubDate>Tue, 15 Dec 2026 00:34:32 +0000</pubDate>
-<description>To start, run /eval-builder in your repo. Claude finds PRs that introduced a bug you later fixed and builds a test set.
-
-It can test Claude Approvals classifiers too.
-
-In public beta with a Claude subscription. Evals count toward your usage: https://code.claude.com/docs/en/eval-builder</description>
-</item>
-<item>
-<title>@ClaudeDevs: We're making it easier to build your own code review evals.</title>
-<link>https://x.com/ClaudeDevs/status/2132635379463537078</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132635379463537078</guid>
-<pubDate>Tue, 15 Dec 2026 00:34:31 +0000</pubDate>
-<description>We're making it easier to build your own code review evals.
-
-/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed.</description>
 </item>
 </channel></rss>
