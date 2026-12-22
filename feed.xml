@@ -79,6 +79,20 @@ Terms apply https://support.claude.com/en/articles/19096155</description>
 <description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
 </item>
 <item>
+<title>Piloting a speed limit on AI self-improvement</title>
+<link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
+</item>
+<item>
+<title>How AI is changing AI research</title>
+<link>https://www.anthropic.com/research/ai-changing-ai-research</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/ai-changing-ai-research</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.</description>
+</item>
+<item>
 <title>@ClaudeDevs: If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to hav…</title>
 <link>https://x.com/ClaudeDevs/status/2134051927558324657</link>
 <guid isPermaLink="true">https://x.com/ClaudeDevs/status/2134051927558324657</guid>
@@ -444,26 +458,5 @@ It's on by default for Pro, Max, Ultra and Team in the terminal and desktop app,
 <guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131425760670064870</guid>
 <pubDate>Fri, 11 Dec 2026 16:27:55 +0000</pubDate>
 <description>We now take buckets of five minutes, and in them we divide the number of successful requests by the total. We then average the buckets. Server errors count as failures, including capacity errors (HTTP 529), whereas we leave out client errors (HTTP 4xx) from the total.</description>
-</item>
-<item>
-<title>@ClaudeDevs: You can also let Claude approve low-risk PRs by adding a classifier, a prompt that rates each PR's…</title>
-<link>https://x.com/ClaudeDevs/status/2131114535163658399</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131114535163658399</guid>
-<pubDate>Thu, 10 Dec 2026 19:51:14 +0000</pubDate>
-<description>You can also let Claude approve low-risk PRs by adding a classifier, a prompt that rates each PR's risk.
-
-Here, low-risk PRs that pass Code Review don't need a second person. Payments changes always need two people.
-
-How Anthropic uses it: https://claude.dev/blog/our-prs-doubled-every-45-days/</description>
-</item>
-<item>
-<title>@ClaudeDevs: Next, add rules for specific parts of your codebase. Here, PRs need two people, and `payments/` nee…</title>
-<link>https://x.com/ClaudeDevs/status/2131114531279741384</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2131114531279741384</guid>
-<pubDate>Thu, 10 Dec 2026 19:51:13 +0000</pubDate>
-<description>Next, add rules for specific parts of your codebase. Here, PRs need two people, and `payments/` needs someone from that team. Claude comments but can't approve.
-
-If you have a CODEOWNERS file, ask Claude Code to draft a policy from it.
-Setup: https://code.claude.com/docs/en/approvals-setup</description>
 </item>
 </channel></rss>

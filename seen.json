@@ -1815,6 +1815,12 @@
   "published": "",
   "title": "Physical AI"
  },
+ "https://www.anthropic.com/news/piloting-a-speed-limit": {
+  "description": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+  "first_seen": "2026-12-22T00:17:44.964746+00:00",
+  "published": "2026-12-21T00:00:00.000Z",
+  "title": "Piloting a speed limit on AI self-improvement"
+ },
  "https://www.anthropic.com/news/policy": {
   "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
   "first_seen": "2026-10-20T17:26:10.527965+00:00",
@@ -2336,6 +2342,12 @@
  "https://www.anthropic.com/research/agents-judgment-calls": {
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"
+ },
+ "https://www.anthropic.com/research/ai-changing-ai-research": {
+  "description": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+  "first_seen": "2026-12-22T00:17:44.964746+00:00",
+  "published": "2026-12-21T00:00:00.000Z",
+  "title": "How AI is changing AI research"
  },
  "https://www.anthropic.com/research/ai-expectations-gap": {
   "backfill": true,
