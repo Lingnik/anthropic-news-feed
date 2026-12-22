@@ -65,20 +65,6 @@ You get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan
 Terms apply https://support.claude.com/en/articles/19096155</description>
 </item>
 <item>
-<title>Updating Claude’s constitution</title>
-<link>https://www.anthropic.com/news/updating-claudes-constitution</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
-</item>
-<item>
-<title>Sharing our current approach to aligning Claude</title>
-<link>https://www.anthropic.com/research/aligning-claude</link>
-<guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
-</item>
-<item>
 <title>Piloting a speed limit on AI self-improvement</title>
 <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
 <guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
@@ -86,11 +72,25 @@ Terms apply https://support.claude.com/en/articles/19096155</description>
 <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
 </item>
 <item>
+<title>Updating Claude’s constitution</title>
+<link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
+</item>
+<item>
 <title>How AI is changing AI research</title>
 <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
 <guid isPermaLink="true">https://www.anthropic.com/research/ai-changing-ai-research</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 <description>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.</description>
+</item>
+<item>
+<title>Sharing our current approach to aligning Claude</title>
+<link>https://www.anthropic.com/research/aligning-claude</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
 </item>
 <item>
 <title>@ClaudeDevs: If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to hav…</title>
