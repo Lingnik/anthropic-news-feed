@@ -3155,6 +3155,12 @@
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"
  },
+ "https://www.anthropic.com/research/tools-for-a-golden-library": {
+  "description": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+  "first_seen": "2026-12-23T20:47:49.216832+00:00",
+  "published": "2026-12-23T00:00:00.000Z",
+  "title": "Tools for building a golden library for all of mathematics"
+ },
  "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models": {
   "backfill": true,
   "first_seen": "2026-12-17T23:47:22.494570+00:00"

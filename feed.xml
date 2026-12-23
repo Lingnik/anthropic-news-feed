@@ -23,6 +23,13 @@ Each project has its own context, so when you need something from another one, j
 Available on Pro, Max and Ultra.</description>
 </item>
 <item>
+<title>Tools for building a golden library for all of mathematics</title>
+<link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+<guid isPermaLink="true">https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</description>
+</item>
+<item>
 <title>@ClaudeDevs: it's snowing on Claude FM ❄️</title>
 <link>https://x.com/ClaudeDevs/status/2135510706996854821</link>
 <guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135510706996854821</guid>
@@ -455,14 +462,5 @@ Turn it on in Settings under Desktop app.</description>
 <guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132898547737796963</guid>
 <pubDate>Tue, 15 Dec 2026 18:00:15 +0000</pubDate>
 <description>we got a legendary pebble named Brenda 🥹 what did everyone else get?</description>
-</item>
-<item>
-<title>@ClaudeDevs: Claude Code can help you build evals and hill climb on them.</title>
-<link>https://x.com/ClaudeDevs/status/2132891939620225367</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132891939620225367</guid>
-<pubDate>Tue, 15 Dec 2026 17:34:00 +0000</pubDate>
-<description>Claude Code can help you build evals and hill climb on them.
-
-Learn how both techniques work and how to fix five common problems.</description>
 </item>
 </channel></rss>
