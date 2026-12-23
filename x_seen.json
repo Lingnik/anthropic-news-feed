@@ -2,24 +2,10 @@
  "accounts": {
   "ClaudeDevs": {
    "failures": 0,
-   "max_id": "2135510706996854821"
+   "max_id": "2135828464267915491"
   }
  },
  "items": {
-  "https://x.com/ClaudeDevs/status/2122751850265112746": {
-   "account": "ClaudeDevs",
-   "description": "Linked billing is live today in beta with Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield AI, Kilo Code, Linear, Major, Mintlify, Niteshift, Omni, OpenArt, Railway, Ramp, Runlayer, Tessera, Tines and Warp.\n\nTo add support or learn more: https://claude.com/blog/linked-billing-on-claude-platform",
-   "first_seen": "2026-11-17T18:22:59.854377+00:00",
-   "published": "2026-11-17T18:00:54+00:00",
-   "title": "@ClaudeDevs: Linked billing is live today in beta with Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield…"
-  },
-  "https://x.com/ClaudeDevs/status/2122801681939234950": {
-   "account": "ClaudeDevs",
-   "description": "Check out Code Mode, a new, experimental way for Claude Code to work with tools. Claude writes scripts that chain your tools together in sophisticated ways, and it can answer you while long commands are still running. \n\nOpt in with CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 http://code.claude.com/docs/en/code-mode",
-   "first_seen": "2026-11-17T21:50:01.046592+00:00",
-   "published": "2026-11-17T21:18:55+00:00",
-   "title": "@ClaudeDevs: Check out Code Mode, a new, experimental way for Claude Code to work with tools. Claude writes scri…"
-  },
   "https://x.com/ClaudeDevs/status/2122821051910684824": {
    "account": "ClaudeDevs",
    "description": "You can now opt into more frequent builds of Claude Desktop on Windows and Mac.\n\nSwitch to the Latest release channel in Settings > Desktop app. You'll get fixes and improvements faster, but these builds can be less reliable than Stable, which stays the default.",
@@ -705,6 +691,20 @@
    "first_seen": "2026-12-23T00:48:40.019050+00:00",
    "published": "2026-12-22T23:00:03+00:00",
    "title": "@ClaudeDevs: it's snowing on Claude FM ❄️"
+  },
+  "https://x.com/ClaudeDevs/status/2135828462955081861": {
+   "account": "ClaudeDevs",
+   "description": "Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.\n\nAvailable on Pro, Max and Ultra.",
+   "first_seen": "2026-12-23T20:17:32.989138+00:00",
+   "published": "2026-12-23T20:02:41+00:00",
+   "title": "@ClaudeDevs: Claude Code Projects can now message each other."
+  },
+  "https://x.com/ClaudeDevs/status/2135828464267915491": {
+   "account": "ClaudeDevs",
+   "description": "Claude shows you the first message before it’s sent, and you can turn messaging off for any project in its settings.",
+   "first_seen": "2026-12-23T20:17:32.989138+00:00",
+   "published": "2026-12-23T20:02:42+00:00",
+   "title": "@ClaudeDevs: Claude shows you the first message before it’s sent, and you can turn messaging off for any project…"
   }
  }
 }

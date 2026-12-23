@@ -3,7 +3,25 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Tue, 22 Dec 2026 23:00:03 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:02:42 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: Claude shows you the first message before it’s sent, and you can turn messaging off for any project…</title>
+<link>https://x.com/ClaudeDevs/status/2135828464267915491</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135828464267915491</guid>
+<pubDate>Wed, 23 Dec 2026 20:02:42 +0000</pubDate>
+<description>Claude shows you the first message before it’s sent, and you can turn messaging off for any project in its settings.</description>
+</item>
+<item>
+<title>@ClaudeDevs: Claude Code Projects can now message each other.</title>
+<link>https://x.com/ClaudeDevs/status/2135828462955081861</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135828462955081861</guid>
+<pubDate>Wed, 23 Dec 2026 20:02:41 +0000</pubDate>
+<description>Claude Code Projects can now message each other.
+
+Each project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.
+
+Available on Pro, Max and Ultra.</description>
+</item>
 <item>
 <title>@ClaudeDevs: it's snowing on Claude FM ❄️</title>
 <link>https://x.com/ClaudeDevs/status/2135510706996854821</link>
@@ -446,21 +464,5 @@ Turn it on in Settings under Desktop app.</description>
 <description>Claude Code can help you build evals and hill climb on them.
 
 Learn how both techniques work and how to fix five common problems.</description>
-</item>
-<item>
-<title>@ClaudeDevs: If your app uses the Claude API, start with /claude-api build-eval in Claude Code, then run /claude…</title>
-<link>https://x.com/ClaudeDevs/status/2132891940001849471</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132891940001849471</guid>
-<pubDate>Tue, 15 Dec 2026 17:34:00 +0000</pubDate>
-<description>If your app uses the Claude API, start with /claude-api build-eval in Claude Code, then run /claude-api hillclimb.
-
-Read the article: https://claude.dev/blog/automating-eval-design-and-hillclimbing/</description>
-</item>
-<item>
-<title>Physical AI</title>
-<link>https://www.anthropic.com/news/physical-ai</link>
-<guid isPermaLink="true">https://www.anthropic.com/news/physical-ai</guid>
-<pubDate>Tue, 15 Dec 2026 11:26:37 +0000</pubDate>
-<description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
 </item>
 </channel></rss>
