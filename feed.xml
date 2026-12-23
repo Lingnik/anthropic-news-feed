@@ -3,7 +3,18 @@
 <title>Anthropic News</title>
 <link>https://www.anthropic.com/news/</link>
 <description>Posts from anthropic.com (news, research, launches and features) and the Alignment Science blog, and from the X accounts in x-accounts.txt. Unofficial.</description>
-<lastBuildDate>Tue, 22 Dec 2026 21:08:14 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:00:03 +0000</lastBuildDate>
+<item>
+<title>@ClaudeDevs: it's snowing on Claude FM ❄️</title>
+<link>https://x.com/ClaudeDevs/status/2135510706996854821</link>
+<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2135510706996854821</guid>
+<pubDate>Tue, 22 Dec 2026 23:00:03 +0000</pubDate>
+<description>it's snowing on Claude FM ❄️
+
+grab a blanket and get cozy with Clawd
+
+https://clau.de/radio</description>
+</item>
 <item>
 <title>@ClaudeDevs: You can now use your camera and microphone in artifacts! </title>
 <link>https://x.com/ClaudeDevs/status/2135482569533657371</link>
@@ -451,14 +462,5 @@ Read the article: https://claude.dev/blog/automating-eval-design-and-hillclimbin
 <guid isPermaLink="true">https://www.anthropic.com/news/physical-ai</guid>
 <pubDate>Tue, 15 Dec 2026 11:26:37 +0000</pubDate>
 <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-</item>
-<item>
-<title>@ClaudeDevs: Use it to test /code-review on your own code before you roll it out to your team.</title>
-<link>https://x.com/ClaudeDevs/status/2132635381321416875</link>
-<guid isPermaLink="true">https://x.com/ClaudeDevs/status/2132635381321416875</guid>
-<pubDate>Tue, 15 Dec 2026 00:34:32 +0000</pubDate>
-<description>Use it to test /code-review on your own code before you roll it out to your team.
-
-If the review misses a bug, add a rule to REVIEW.md and run the eval again to see if the rule helped.</description>
 </item>
 </channel></rss>

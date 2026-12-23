@@ -1,18 +1,11 @@
 {
  "accounts": {
   "ClaudeDevs": {
-   "failures": 4,
-   "max_id": "2135482570972250416"
+   "failures": 0,
+   "max_id": "2135510706996854821"
   }
  },
  "items": {
-  "https://x.com/ClaudeDevs/status/2122751848964841675": {
-   "account": "ClaudeDevs",
-   "description": "Platforms can offer Claude without building their own metering or invoicing. They decide who pays on each request and can understand usage by customer.\n\nCustomers can draw down an existing Anthropic commitment or pay as they go, and see spend by platform.",
-   "first_seen": "2026-11-17T18:22:59.854377+00:00",
-   "published": "2026-11-17T18:00:54+00:00",
-   "title": "@ClaudeDevs: Platforms can offer Claude without building their own metering or invoicing. They decide who pays o…"
-  },
   "https://x.com/ClaudeDevs/status/2122751850265112746": {
    "account": "ClaudeDevs",
    "description": "Linked billing is live today in beta with Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield AI, Kilo Code, Linear, Major, Mintlify, Niteshift, Omni, OpenArt, Railway, Ramp, Runlayer, Tessera, Tines and Warp.\n\nTo add support or learn more: https://claude.com/blog/linked-billing-on-claude-platform",
@@ -705,6 +698,13 @@
    "first_seen": "2026-12-22T21:47:46.699602+00:00",
    "published": "2026-12-22T21:08:14+00:00",
    "title": "@ClaudeDevs: .@maxleiter built this snowboarding game with Claude Opus 5.6, using code and 3D software. You don’…"
+  },
+  "https://x.com/ClaudeDevs/status/2135510706996854821": {
+   "account": "ClaudeDevs",
+   "description": "it's snowing on Claude FM ❄️\n\ngrab a blanket and get cozy with Clawd\n\nhttps://clau.de/radio",
+   "first_seen": "2026-12-23T00:48:40.019050+00:00",
+   "published": "2026-12-22T23:00:03+00:00",
+   "title": "@ClaudeDevs: it's snowing on Claude FM ❄️"
   }
  }
 }
